@@ -17,16 +17,13 @@
 - ✅ CI pipeline - lint + unit tests + build + preview.
 > > 
 - ✅ GitHub Projects - workflow tracking and task management.
-- ✅ Figma - UI elements, mockups.
 
 
 ## Suggested Features
 
-Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
+Feature | Description | Accepted ✅ / Rejected 🚫 / TBD 👀
 -- | -- | --
-| ⭐ 11) Backend & Data Persistence – up to 80 pts | -- | --
 User Authentication | Implement OAuth for secure login and user management. Google, GitHub (OAuth) | ✅
-WebSocket or Firestore real-time | Implement real-time features.
 -- | -- | --
 Overview | Project description, members, and key resources.
 List Board | Organize tasks in a powerful table. | 👀
@@ -45,18 +42,16 @@ Task Tracking | Monitor task progress and status updates. | 👀
 Notifications | Send reminders for deadlines and updates on task status.
 Labels and Tags | Organize tasks with customizable labels and tags.
 -- | -- | --
-| ⭐ 8) UI, Styling & Theming – up to 70 pts | -- | --
 Dark Mode | Offer a dark mode option for customizing the user interface. | ✅
 Mobile Responsiveness | Ensure the application is usable on mobile devices. | ✅
 Angular animations | That improve UX. | ✅
 Good empty/loading/error states, skeletons | Show user-friendly messages and view without content. | ✅
 -- | -- | --
-| ⭐ 14) Internationalization – up to 20 pts | -- | --
 Internationalization | Two languages using Angular i18n or ngx-translate. | ✅
 
 ## Advanced Features
 
-Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
+Feature | Description | Accepted ✅ / Rejected 🚫 / TBD 👀
 -- | -- | --
 Due Dates and Reminders | Enable users to set due dates and receive reminders for upcoming deadlines.
 Recurring Tasks | Support for tasks that repeat on a regular schedule (daily, weekly, etc.). 
@@ -72,7 +67,7 @@ User Roles and Permissions | Implement different user roles (admin, member, gues
 
 ## User Experience Enhancements
 
-Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
+Feature | Description | Accepted ✅ / Rejected 🚫 / TBD 👀
 -- | -- | --
 Drag-and-Drop Interface | Implement a user-friendly drag-and-drop interface for task management.
 Keyboard Shortcuts | Provide keyboard shortcuts for common actions to improve efficiency.
