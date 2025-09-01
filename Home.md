@@ -1,0 +1,52 @@
+# Welcome to the FoxFlow Task-Management Angular application!
+
+## Technologies to Use
+
+- ✅ Angular - Frontend framework for building the UI.
+- ✅ TypeScript - Programming language for Angular development.
+- ✅ Firebase - Backend services including Firestore for database, Authentication, and Hosting.
+- ✅ OAuth - Secure authentication for user login.
+- ✅ RxJS - For reactive programming in Angular.
+- ✅ NgRx - State management for Angular applications.
+- ✅ Angular Material - For responsive UI design.
+
+## Suggested Features
+
+You can use your emoji variant: ☺️ ♥️ 🔥 ⭐ 💩 ❔ 📌 ⚠️ ❌
+
+Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
+-- | -- | --
+User Authentication | Implement OAuth for secure login and user management. | ✅
+OAuth | ✅ Google, ✅ GitHub
+Task Creation and Assignment | Users can create tasks, assign them to team members, and set deadlines. | ✅
+Subtasks | Allow users to break down tasks into smaller, manageable subtasks. | ✅
+Kanban Board | Visualize tasks in a drag-and-drop interface similar to Trello. | ✅
+Collaboration Tools | Allow users to comment on tasks and share files. | ✅
+Task Tracking | Monitor task progress and status updates. | 👀
+Notifications | Send reminders for deadlines and updates on task status. |❔
+Search and Filter | Enable users to search and filter tasks based on various criteria. | 👀
+Labels and Tags | Organize tasks with customizable labels and tags. | 👀
+Analytics Dashboard | Provide insights into task completion rates and team performance. |❔
+Mobile Responsiveness | Ensure the application is usable on mobile devices. | ✅
+Dark Mode | Offer a dark mode option for customizing the user interface. | ✅
+
+## Advanced Features
+
+Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
+-- | -- | --
+Due Dates and Reminders | Enable users to set due dates and receive reminders for upcoming deadlines. | 👀
+Recurring Tasks | Support for tasks that repeat on a regular schedule (daily, weekly, etc.). | ❔
+Custom Fields | Allow users to create custom fields for tasks to capture specific information. | ❔
+Task Dependencies | Enable users to set dependencies between tasks, indicating which tasks must be completed before others can start. | ❔
+Time Tracking | Integrate time tracking features to monitor how long tasks take to complete. | ❔
+Project Templates | Provide pre-defined templates for common project types to streamline task creation. | 👀
+File Attachments | Allow users to attach files and documents directly to tasks for easy access. | ❔
+Integrations with Other Tools | Support integrations with popular tools like Slack, Google Drive, and calendar applications. | ❔
+Team Collaboration Features | Include features like team chat, mentions, and activity feeds to enhance collaboration. | 👀
+Gantt Charts | Visualize project timelines and task dependencies using Gantt charts. | ❔
+Progress Tracking | Provide visual indicators of task and project progress (e.g., percentage completion). | ❔
+User Roles and Permissions | Implement different user roles (admin, member, guest) with varying permissions. | ❔
+
+
+
+
