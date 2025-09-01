@@ -25,7 +25,6 @@
 Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
 -- | -- | --
 | ⭐ 11) Backend & Data Persistence – up to 80 pts | -- | --
-Backend | Use Firebase to store projects. | ✅
 User Authentication | Implement OAuth for secure login and user management. | ✅
 OAuth | Google, GitHub, and more...  | ✅
 WebSocket or Firestore real-time | Implement real-time features.
