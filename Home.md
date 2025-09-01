@@ -22,15 +22,12 @@
 
 ## Suggested Features
 
-You can use your emoji variant: ☺️ ♥️ 🔥 ⭐ 💩 ❔ 📌 ⚠️ ❌
-
 Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
 -- | -- | --
 | ⭐ 11) Backend & Data Persistence – up to 80 pts | -- | --
 Backend | Use Firebase to store projects. | ✅
 User Authentication | Implement OAuth for secure login and user management. | ✅
-OAuth | ✅ Google, ✅ GitHub, and more...
-Auth | JWT | ❌
+OAuth | Google, GitHub, and more...  | ✅
 WebSocket or Firestore real-time | Implement real-time features.
 -- | -- | --
 Overview | Project description, members, and key resources.
