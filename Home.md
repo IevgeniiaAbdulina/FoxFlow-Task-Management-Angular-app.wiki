@@ -48,7 +48,7 @@ Sort | Enable users to sort tasks by Due date or Assignee members.
 Collaboration Tools | Allow users to comment on tasks and share files. | 👀
 Task Tracking | Monitor task progress and status updates. | 👀
 Notifications | Send reminders for deadlines and updates on task status.
-Labels and Tags | Organize tasks with customizable labels and tags. | 👀
+Labels and Tags | Organize tasks with customizable labels and tags.
 -- | -- | --
 | ⭐ 8) UI, Styling & Theming – up to 70 pts | -- | --
 Dark Mode | Offer a dark mode option for customizing the user interface. | ✅
@@ -63,29 +63,27 @@ Internationalization | Two languages using Angular i18n or ngx-translate. | ✅
 
 Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
 -- | -- | --
-Due Dates and Reminders | Enable users to set due dates and receive reminders for upcoming deadlines. | 👀
-Recurring Tasks | Support for tasks that repeat on a regular schedule (daily, weekly, etc.). | ❔
-Custom Fields | Allow users to create custom fields for tasks to capture specific information. | ❔
-Task Dependencies | Enable users to set dependencies between tasks, indicating which tasks must be completed before others can start. | ❔
-Time Tracking | Integrate time tracking features to monitor how long tasks take to complete. | ❔
-Project Templates | Provide pre-defined templates for common project types to streamline task creation. | 👀
-File Attachments | Allow users to attach files and documents directly to tasks for easy access. | ❔
-Integrations with Other Tools | Support integrations with popular tools like Slack, Google Drive, and calendar applications. | ❔
-Team Collaboration Features | Include features like team chat, mentions, and activity feeds to enhance collaboration. | 👀
-Gantt Charts | Visualize project timelines and task dependencies using Gantt charts. | ❔
-Progress Tracking | Provide visual indicators of task and project progress (e.g., percentage completion). | ❔
-User Roles and Permissions | Implement different user roles (admin, member, guest) with varying permissions. | ❔
+Due Dates and Reminders | Enable users to set due dates and receive reminders for upcoming deadlines.
+Recurring Tasks | Support for tasks that repeat on a regular schedule (daily, weekly, etc.). 
+Custom Fields | Allow users to create custom fields for tasks to capture specific information.
+Time Tracking | Integrate time tracking features to monitor how long tasks take to complete.
+Project Templates | Provide pre-defined templates for common project types to streamline task creation.
+File Attachments | Allow users to attach files and documents directly to tasks for easy access.
+Integrations with Other Tools | Support integrations with popular tools like Slack, Google Drive, and calendar applications.
+Team Collaboration Features | Include features like team chat, mentions, and activity feeds to enhance collaboration.
+Progress Tracking | Provide visual indicators of task and project progress (e.g., percentage completion).
+User Roles and Permissions | Implement different user roles (admin, member, guest) with varying permissions.
 
 
 ## User Experience Enhancements
 
 Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
 -- | -- | --
-Drag-and-Drop Interface | Implement a user-friendly drag-and-drop interface for task management. | ✅
-Keyboard Shortcuts | Provide keyboard shortcuts for common actions to improve efficiency. | ❔
-Customizable Dashboards | Allow users to customize their dashboard layout and widgets. | ❔
-Onboarding Tutorials | Include guided tutorials for new users to help them navigate the application. | ❔
-Search Functionality | Enhance search capabilities to quickly find tasks, projects, or users. | ❔
-Mark task Complete | Show success notification or animated image. | 👀
+Drag-and-Drop Interface | Implement a user-friendly drag-and-drop interface for task management.
+Keyboard Shortcuts | Provide keyboard shortcuts for common actions to improve efficiency.
+Customizable Dashboards | Allow users to customize their dashboard layout and widgets.
+Onboarding Tutorials | Include guided tutorials for new users to help them navigate the application.
+Search Functionality | Enhance search capabilities to quickly find tasks, projects, or users.
+Mark task Complete | Show success notification or animated image.
 
 
