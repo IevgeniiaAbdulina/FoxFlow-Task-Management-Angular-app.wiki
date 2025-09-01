@@ -18,7 +18,7 @@
 > > 
 - ✅ GitHub Projects - workflow tracking and task management.
 - ✅ Figma - UI elements, mockups.
-- ✅ Google Fonts & Icons & custom icons.
+
 
 ## Suggested Features
 
