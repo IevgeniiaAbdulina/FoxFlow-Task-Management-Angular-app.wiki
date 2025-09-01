@@ -25,8 +25,7 @@
 Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
 -- | -- | --
 | ⭐ 11) Backend & Data Persistence – up to 80 pts | -- | --
-User Authentication | Implement OAuth for secure login and user management. | ✅
-OAuth | Google, GitHub, and more...  | ✅
+User Authentication | Implement OAuth for secure login and user management. Google, GitHub (OAuth) | ✅
 WebSocket or Firestore real-time | Implement real-time features.
 -- | -- | --
 Overview | Project description, members, and key resources.
