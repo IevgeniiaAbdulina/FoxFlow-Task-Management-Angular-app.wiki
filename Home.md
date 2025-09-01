@@ -27,7 +27,8 @@ You can use your emoji variant: ☺️ ♥️ 🔥 ⭐ 💩 ❔ 📌 ⚠️ ❌
 Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
 -- | -- | --
 User Authentication | Implement OAuth for secure login and user management. | ✅
-OAuth | ✅ Google, ✅ GitHub
+OAuth | ✅ Google, ✅ GitHub, and more...
+Auth | JWT | ❌
 Task Creation and Assignment | Users can create tasks, assign them to team members, and set deadlines. | ✅
 Subtasks | Allow users to break down tasks into smaller, manageable subtasks. | ✅
 Kanban Board | Visualize tasks in a drag-and-drop interface similar to Trello. | ✅
@@ -69,5 +70,6 @@ Keyboard Shortcuts | Provide keyboard shortcuts for common actions to improve ef
 Customizable Dashboards | Allow users to customize their dashboard layout and widgets. | ❔
 Onboarding Tutorials | Include guided tutorials for new users to help them navigate the application. | ❔
 Search Functionality | Enhance search capabilities to quickly find tasks, projects, or users. | ❔
+Mark task Complete | Show success notification or animated image. | 👀
 
 
