@@ -26,22 +26,38 @@ You can use your emoji variant: ☺️ ♥️ 🔥 ⭐ 💩 ❔ 📌 ⚠️ ❌
 
 Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
 -- | -- | --
+| ⭐ 11) Backend & Data Persistence – up to 80 pts | -- | --
+Backend | Use Firebase to store projects. | ✅
 User Authentication | Implement OAuth for secure login and user management. | ✅
 OAuth | ✅ Google, ✅ GitHub, and more...
 Auth | JWT | ❌
+WebSocket or Firestore real-time | Implement real-time features.
+-- | -- | --
+Overview | Project description, members, and key resources.
+List Board | Organize tasks in a powerful table. | 👀
+Kanban Board | Track work in a Kanban view. | ✅
+Calendar | Plan weekly or monthly work. | 👀
+Messages | Communicate with others.
+Analytics Dashboard | Generate real-time reports with customizable charts. | 👀
+-- | -- | --
 Task Creation and Assignment | Users can create tasks, assign them to team members, and set deadlines. | ✅
 Subtasks | Allow users to break down tasks into smaller, manageable subtasks. | ✅
-Kanban Board | Visualize tasks in a drag-and-drop interface similar to Trello. | ✅
-Collaboration Tools | Allow users to comment on tasks and share files. | ✅
-Task Tracking | Monitor task progress and status updates. | 👀
-Notifications | Send reminders for deadlines and updates on task status. |❔
 Search and Filter | Enable users to search and filter tasks based on various criteria. | 👀
+Sort | Enable users to sort tasks by Due date or Assignee members.
+-- | -- | --
+Collaboration Tools | Allow users to comment on tasks and share files. | 👀
+Task Tracking | Monitor task progress and status updates. | 👀
+Notifications | Send reminders for deadlines and updates on task status.
 Labels and Tags | Organize tasks with customizable labels and tags. | 👀
-Analytics Dashboard | Provide insights into task completion rates and team performance. |❔
-Mobile Responsiveness | Ensure the application is usable on mobile devices. | ✅
+-- | -- | --
+| ⭐ 8) UI, Styling & Theming – up to 70 pts | -- | --
 Dark Mode | Offer a dark mode option for customizing the user interface. | ✅
+Mobile Responsiveness | Ensure the application is usable on mobile devices. | ✅
+Angular animations | That improve UX. | ✅
+Good empty/loading/error states, skeletons | Show user-friendly messages and view without content. | ✅
+-- | -- | --
+| ⭐ 14) Internationalization – up to 20 pts | -- | --
 Internationalization | Two languages using Angular i18n or ngx-translate. | ✅
-
 
 ## Advanced Features
 
