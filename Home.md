@@ -13,7 +13,7 @@
 - ✅ Google Fonts & Icons & custom icons.
 > >
 - ✅ ESLint, Prettier, Husky, Lint-Sataged & Sheriff - Clear coding guidelines for a clean and consistent codebase.
-- ✅ Testing Jasmine/Karma - unit tests for core logic and **E2E** for a main user flow.
+- ✅ Testing Jasmine/Karma - unit tests for core logic and **E2E** for the main user flow.
 - ✅ CI pipeline - lint + unit tests + build + preview.
 > > 
 - ✅ GitHub Projects - workflow tracking and task management.
