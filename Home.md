@@ -30,6 +30,7 @@ Analytics Dashboard | Provide insights into task completion rates and team perfo
 Mobile Responsiveness | Ensure the application is usable on mobile devices. | ✅
 Dark Mode | Offer a dark mode option for customizing the user interface. | ✅
 
+
 ## Advanced Features
 
 Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
@@ -48,5 +49,14 @@ Progress Tracking | Provide visual indicators of task and project progress (e.g.
 User Roles and Permissions | Implement different user roles (admin, member, guest) with varying permissions. | ❔
 
 
+## User Experience Enhancements
+
+Feature | Description | Include ✅ / Reject 🚫 / Propose 👀
+-- | -- | --
+Drag-and-Drop Interface | Implement a user-friendly drag-and-drop interface for task management. | ✅
+Keyboard Shortcuts | Provide keyboard shortcuts for common actions to improve efficiency. | ❔
+Customizable Dashboards | Allow users to customize their dashboard layout and widgets. | ❔
+Onboarding Tutorials | Include guided tutorials for new users to help them navigate the application. | ❔
+Search Functionality | Enhance search capabilities to quickly find tasks, projects, or users. | ❔
 
 
