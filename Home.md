@@ -8,7 +8,17 @@
 - ✅ OAuth - Secure authentication for user login.
 - ✅ RxJS - For reactive programming in Angular.
 - ✅ NgRx - State management for Angular applications.
+> >
 - ✅ Angular Material - For responsive UI design.
+- ✅ Google Fonts & Icons & custom icons.
+> >
+- ✅ ESLint, Prettier, Husky, Lint-Sataged & Sheriff - Clear coding guidelines for a clean and consistent codebase.
+- ✅ Testing Jasmine/Karma - unit tests for core logic and **E2E** for a main user flow.
+- ✅ CI pipeline - lint + unit tests + build + preview.
+> > 
+- ✅ GitHub Projects - workflow tracking and task management.
+- ✅ Figma - UI elements, mockups.
+- ✅ Google Fonts & Icons & custom icons.
 
 ## Suggested Features
 
@@ -29,6 +39,7 @@ Labels and Tags | Organize tasks with customizable labels and tags. | 👀
 Analytics Dashboard | Provide insights into task completion rates and team performance. |❔
 Mobile Responsiveness | Ensure the application is usable on mobile devices. | ✅
 Dark Mode | Offer a dark mode option for customizing the user interface. | ✅
+Internationalization | Two languages using Angular i18n or ngx-translate. | ✅
 
 
 ## Advanced Features
