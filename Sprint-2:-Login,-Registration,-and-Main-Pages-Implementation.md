@@ -41,6 +41,15 @@
 - Implement routing for navigation between `login`, `registration`, and `home` pages. [FOXFLOW-2-09]()
 - Implement a 404 (Not Found) page for invalid route requests. [FOXFLOW-2-10]()
 
+#### 📋 Page content
+
+- Short application description.
+- links to GitHub profiles of all authors, the year of creation, the RS School logo, and a link to the Angular course. 
+   Use accessible images (alt text) and clear links. 
+   Logo: https://rs.school/_next/static/media/rss-logo.c19ce1b4.svg Course: https://rs.school/courses/angular
+
+> Home page content, like the About page. Available to unauthorized users.
+
 ### 📚 Useful Links and Resources
 
 - [Implement Google Sign-In(OAuth) in your Angular App in under 15 minutes](https://angular.love/implement-google-sign-inoauth-in-your-angular-app-in-under-15-minutes)
