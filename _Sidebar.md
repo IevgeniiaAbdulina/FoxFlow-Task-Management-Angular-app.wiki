@@ -19,7 +19,7 @@
 
       - [Issue FOXFLOW-1-11: Create ESLint script](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
       - [Issue FOXFLOW-1-12: Create Prettier script](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
-      - [Issue FOXFLOW-1-13: Create tests script](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
+      - [Issue FOXFLOW-1-13: Create test script](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
 
 Acceptance Criteria
 A script for running Prettier is created.
