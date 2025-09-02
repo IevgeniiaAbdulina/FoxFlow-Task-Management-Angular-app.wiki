@@ -49,17 +49,17 @@ In the first sprint, the team will focus on setting up the project repository, e
 
 ### 5. Development Scripts 🖊️
 
-- Create a script for running ESLint across the codebase, enabling quick and efficient identification of coding style issues and potential errors. [FOXFLOW-1-11](description) 🐞
-- Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style. [FOXFLOW-1-12](description) 🎨
-- Create a script for running Jasmine/Karma tests, streamlining the process of executing tests and generating reports (test coverage) on test outcomes. [FOXFLOW-1-13](description) 🧾
+- Create a script for running ESLint across the codebase, enabling quick and efficient identification of coding style issues and potential errors. [FOXFLOW-1-11](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts) 🐞
+- Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style. [FOXFLOW-1-12](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts) 🎨
+- Create a script for running Jasmine/Karma tests, streamlining the process of executing tests and generating reports (test coverage) on test outcomes. [FOXFLOW-1-13](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts) 🧾
 
 ### 6. Comprehensive README 📝
 
-- Clear README with run steps, env variables, and architecture diagram. [FOXFLOW-1-13](description) - **20 pts**
-- Performance budget in README + measured Lighthouse gains. [FOXFLOW-1-14](description) - **20 pts**
-- Add a thorough README file in the repository, describing the project, its purpose, and the technology stack used. [FOXFLOW-1-15](description) 📘
-- Clearly document all available scripts (e.g., for running ESLint, Prettier, and Jest or Vitest tests) and their usage in the README file. [FOXFLOW-1-16](description) 📜
-- Provide detailed instructions for setting up and running the project locally, ensuring newcomers and contributors can quickly get started. [FOXFLOW-1-17](description) 🚀
+- Clear README with run steps, env variables, and architecture diagram. [FOXFLOW-1-14](description) - **20 pts**
+- Performance budget in README + measured Lighthouse gains. [FOXFLOW-1-15](description) - **20 pts**
+- Add a thorough README file in the repository, describing the project, its purpose, and the technology stack used. [FOXFLOW-1-16](description) 📘
+- Clearly document all available scripts (e.g., for running ESLint, Prettier, and Jest or Vitest tests) and their usage in the README file. [FOXFLOW-1-17](description) 📜
+- Provide detailed instructions for setting up and running the project locally, ensuring newcomers and contributors can quickly get started. [FOXFLOW-1-18](description) 🚀
 
 ### Useful Links and Resources 🔗
 
