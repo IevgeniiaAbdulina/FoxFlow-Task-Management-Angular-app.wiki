@@ -34,7 +34,7 @@ In the first sprint, the team will focus on setting up the project repository, e
 - Firebase project. [FOXFLOW-1-01](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-01-create-firebase-project) - **40 pts**  💼
 - OAuth Firebase. [FOXFLOW-1-02](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-02-implement-oauth-firebase) - **20 pts** 🔐
 -  App Hosting Firebase [FOXFLOW-1-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-03-implement-app-hosting-firebase)
-- Realtime features Firestore realtime [FOXFLOW-1-03](description) - **20 pts** 🔄
+- Realtime features Firestore realtime [FOXFLOW-1-03] - **20 pts** 🔄
 
 
 ### 4. Development Environment Configuration (required, 0 points) ⚙️
