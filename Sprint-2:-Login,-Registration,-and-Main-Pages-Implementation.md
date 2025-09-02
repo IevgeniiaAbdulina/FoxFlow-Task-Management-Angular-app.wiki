@@ -11,37 +11,37 @@
 
 #### Requirements
 
-#### 🔗 1. Integration with Authentication Service
+#### 🔗 1. Integration with the Authentication Service. [FOXFLOW-2-01](description)
 
-- Integrate the login & Registration page with a chosen authentication service (Firebase) to handle user authentication. [FOXFLOW-2-01](description)
-- Implement error handling for failed authentication attempts, such as incorrect input data, and display user-friendly error messages. [FOXFLOW-2-02](description)
+- Integrate the login & Registration page with a chosen authentication service (Firebase) to handle user authentication.
+- Implement error handling for failed authentication attempts, such as incorrect input data, and display user-friendly error messages.
 
-#### 🔄 2. Redirection
+#### 🔄 2. Redirection. [FOXFLOW-2-02](description)
 
-- Redirect users to the application's `main` page upon successful login or registration. [FOXFLOW-2-03](description)
-- Redirect users who are already logged in to the main page if they try to access the login or registration page. [FOXFLOW-2-04](description)
+- Redirect users to the application's `main` page upon successful login or registration.
+- Redirect users who are already logged in to the main page if they try to access the login or registration page.
 
 > The `main` page will be completed in Sprint-3. The `main` page has projects and dashboards for logged-in users.
 
 
 ### 🖥️ Home Page Enhancements
 
-#### 🎯 Criteria for Header
+#### 🎯 Criteria for Header. [FOXFLOW-2-03]()
 
-- Navigation to login and registration pages for unauthorized users. [FOXFLOW-2-05]()
-- Ability to access the `home` page for all users.  [FOXFLOW-2-06]()
+- Navigation to login and registration pages for unauthorized users.
+- Ability to access the `home` page for all users.
 
-#### 🌐 Centralized Navigation
+#### 🌐 Centralized Navigation. [FOXFLOW-2-04]()
 
-- Add links to all the functional pages of the application on the `home` page. [FOXFLOW-2-07]()
-- Each link should redirect the user correctly to the corresponding page. [FOXFLOW-2-08]()
+- Add links to all the functional pages of the application on the `home` page.
+- Each link should redirect the user correctly to the corresponding page.
 
-#### 🚦 Routing Implementation
+#### 🚦 Routing Implementation. [FOXFLOW-2-05]()
 
-- Implement routing for navigation between `login`, `registration`, and `home` pages. [FOXFLOW-2-09]()
-- Implement a 404 (Not Found) page for invalid route requests. [FOXFLOW-2-10]()
+- Implement routing for navigation between `login`, `registration`, and `home` pages.
+- Implement a 404 (Not Found) page for invalid route requests.
 
-#### 📋 Page content
+#### 📋 Page content [FOXFLOW-2-06]()
 
 - Short application description.
 - links to GitHub profiles of all authors, the year of creation, the RS School logo, and a link to the Angular course. 
