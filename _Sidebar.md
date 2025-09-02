@@ -10,7 +10,7 @@
  - [4. Development Environment Configuration (required, 0 points) ⚙️](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#4-development-environment-configuration-required-0-points-%EF%B8%8F)
       - [Issue FOXFLOW-1-05: Set up project](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration#issue-foxflow-1-05-set-up-project)
       - [Issue FOXFLOW-1-06: Configure TypeScript](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration#issue-foxflow-1-05-set-up-project)
-      - [Issue FOXFLOW-1-07: Configure TypeScript](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration#issue-foxflow-1-05-set-up-project)
+      - [Issue FOXFLOW-1-07: Configure ESLint](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration#issue-foxflow-1-05-set-up-project)
       - [Issue FOXFLOW-1-08: Configure Prettier](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration#issue-foxflow-1-05-set-up-project)
       - [Issue FOXFLOW-1-09: Configure Husky](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration#issue-foxflow-1-05-set-up-project)
       - [Issue FOXFLOW-1-10: Configure Lint-Staged and Sheriff](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration#issue-foxflow-1-05-set-up-project)
