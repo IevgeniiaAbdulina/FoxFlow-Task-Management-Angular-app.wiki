@@ -31,7 +31,7 @@ List Board | Organize tasks in a powerful table. | ✅
 Kanban Board | Track work in a Kanban view. | ✅
 Calendar | Plan weekly or monthly work. | 👀
 Messages | Communicate with others.
-Analytics Dashboard | Generate real-time reports with customizable charts. | ✅
+Analytics Dashboard | Generate real-time reports with customizable charts. (Use Signals & Reactivity)| ✅
 -- | -- | --
 Task Creation and Assignment | Users can create tasks, assign them to team members, and set deadlines. | ✅
 Subtasks | Allow users to break down tasks into smaller, manageable subtasks. | ✅
@@ -40,7 +40,7 @@ Sort | Enable users to sort tasks by Due date or Assignee members. | ✅
 -- | -- | --
 Collaboration Tools | Allow users to comment on tasks and share files. | ✅
 Task Tracking | Monitor task progress and status updates. | ✅
-Notifications | Send reminders for deadlines and updates on task status. | ✅
+Notifications | Send reminders for deadlines and updates on task status. (Optional: add accent text color or status label on a task card) | ✅
 Labels and Tags | Organize tasks with customizable labels and tags. | 👀
 -- | -- | --
 Dark Mode | Offer a dark mode option for customizing the user interface. | ✅
