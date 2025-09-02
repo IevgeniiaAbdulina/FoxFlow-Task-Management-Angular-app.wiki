@@ -25,9 +25,8 @@ Clear README with run steps, env variables, and architecture diagram. - **20 pts
 
 Performance budget in README + measured Lighthouse gains. - **20 pts**
 
-***
-
 #### Useful links 🔗
 
+- [Performance budgets](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Performance_budgets)
 - [Lighthouse performance scoring](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring)
 
