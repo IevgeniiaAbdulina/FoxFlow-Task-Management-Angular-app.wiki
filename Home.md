@@ -2,12 +2,13 @@
 
 ## Technologies to Use
 
-- ✅ Angular - Frontend framework for building the UI.
+- ✅ Angular - Frontend framework for building the UI. [Angular 20.2.1]
 - ✅ TypeScript - Programming language for Angular development.
 - ✅ Firebase - Backend services including Firestore for database, Authentication, and Hosting.
 - ✅ OAuth - Secure authentication for user login.
 - ✅ RxJS - For reactive programming in Angular.
 - ✅ NgRx - State management for Angular applications.
+- ✅ SCSS - stylesheets using the Angular CLI.
 > >
 - ✅ Angular Material - For responsive UI design.
 - ✅ Google Fonts & Icons & custom icons.
