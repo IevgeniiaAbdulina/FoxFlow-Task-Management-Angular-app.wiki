@@ -26,7 +26,7 @@ Feature | Description | Accepted ✅ / Rejected 🚫 / TBD 👀
 User Authentication | Implement OAuth for secure login and user management. Google, GitHub (OAuth) | ✅
 -- | -- | --
 Overview | Project description, members, and key resources.
-List Board | Organize tasks in a powerful table. | 👀
+List Board | Organize tasks in a powerful table. | ✅
 Kanban Board | Track work in a Kanban view. | ✅
 Calendar | Plan weekly or monthly work. | 👀
 Messages | Communicate with others.
@@ -34,8 +34,8 @@ Analytics Dashboard | Generate real-time reports with customizable charts. | �
 -- | -- | --
 Task Creation and Assignment | Users can create tasks, assign them to team members, and set deadlines. | ✅
 Subtasks | Allow users to break down tasks into smaller, manageable subtasks. | ✅
-Search and Filter | Enable users to search and filter tasks based on various criteria. | 👀
-Sort | Enable users to sort tasks by Due date or Assignee members.
+Search and Filter | Enable users to search and filter tasks based on various criteria. | ✅
+Sort | Enable users to sort tasks by Due date or Assignee members. | ✅
 -- | -- | --
 Collaboration Tools | Allow users to comment on tasks and share files. | 👀
 Task Tracking | Monitor task progress and status updates. | 👀
