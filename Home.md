@@ -30,7 +30,7 @@ List Board | Organize tasks in a powerful table. | ✅
 Kanban Board | Track work in a Kanban view. | ✅
 Calendar | Plan weekly or monthly work. | 👀
 Messages | Communicate with others.
-Analytics Dashboard | Generate real-time reports with customizable charts. | 👀
+Analytics Dashboard | Generate real-time reports with customizable charts. | ✅
 -- | -- | --
 Task Creation and Assignment | Users can create tasks, assign them to team members, and set deadlines. | ✅
 Subtasks | Allow users to break down tasks into smaller, manageable subtasks. | ✅
