@@ -28,4 +28,4 @@
 
  - [Useful Links and Resources 🔗](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#useful-links-and-resources-)
 
-## [Sprint 2: Login and Home](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-2:-Login,-Registration,-and-Main-Pages-Implementation)
+## [Sprint 2: Login and Home Page](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-2:-Login,-Registration,-and-Main-Pages-Implementation)
