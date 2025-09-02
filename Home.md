@@ -38,7 +38,7 @@ Search and Filter | Enable users to search and filter tasks based on various cri
 Sort | Enable users to sort tasks by Due date or Assignee members. | ✅
 -- | -- | --
 Collaboration Tools | Allow users to comment on tasks and share files. | ✅
-Task Tracking | Monitor task progress and status updates. | 👀
+Task Tracking | Monitor task progress and status updates. | ✅
 Notifications | Send reminders for deadlines and updates on task status.
 Labels and Tags | Organize tasks with customizable labels and tags.
 -- | -- | --
