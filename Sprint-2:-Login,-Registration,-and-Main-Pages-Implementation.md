@@ -28,18 +28,18 @@
 
 #### 🎯 Criteria for Header
 
-- Navigation to login and registration pages for unauthorized users. [link]()
-- Ability to access the `home` page for all users.  [link]()
+- Navigation to login and registration pages for unauthorized users. [FOXFLOW-2-05]()
+- Ability to access the `home` page for all users.  [FOXFLOW-2-06]()
 
 #### 🌐 Centralized Navigation
 
-- Add links to all the functional pages of the application on the `home` page. [link]()
-- Each link should redirect the user correctly to the corresponding page. [link]()
+- Add links to all the functional pages of the application on the `home` page. [FOXFLOW-2-07]()
+- Each link should redirect the user correctly to the corresponding page. [FOXFLOW-2-08]()
 
 #### 🚦 Routing Implementation
 
-- Implement routing for navigation between `login`, `registration`, and `home` pages. [link]()
-- Implement a 404 (Not Found) page for invalid route requests. [link]()
+- Implement routing for navigation between `login`, `registration`, and `home` pages. [FOXFLOW-2-09]()
+- Implement a 404 (Not Found) page for invalid route requests. [FOXFLOW-2-10]()
 
 ### 📚 Useful Links and Resources
 
