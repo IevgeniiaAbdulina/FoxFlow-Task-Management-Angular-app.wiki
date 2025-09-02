@@ -49,9 +49,9 @@ In the first sprint, the team will focus on setting up the project repository, e
 
 ### 5. Development Scripts 🖊️
 
-- Create a script for running ESLint across the codebase, enabling quick and efficient identification of coding style issues and potential errors. [FOXFLOW-1-10](description) 🐞
-- Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style. [FOXFLOW-1-11](description) 🎨
-- Create a script for running Jasmine/Karma tests, streamlining the process of executing tests and generating reports (test coverage) on test outcomes. [FOXFLOW-1-12](description) 🧾
+- Create a script for running ESLint across the codebase, enabling quick and efficient identification of coding style issues and potential errors. [FOXFLOW-1-11](description) 🐞
+- Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style. [FOXFLOW-1-12](description) 🎨
+- Create a script for running Jasmine/Karma tests, streamlining the process of executing tests and generating reports (test coverage) on test outcomes. [FOXFLOW-1-13](description) 🧾
 
 ### 6. Comprehensive README 📝
 
