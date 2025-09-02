@@ -16,5 +16,14 @@
       - [Issue FOXFLOW-1-10: Configure Lint-Staged and Sheriff](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration#issue-foxflow-1-05-set-up-project)
 
  - [5. Development Scripts 🖊️](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#5-development-scripts-%EF%B8%8F)
+
+      - [Issue FOXFLOW-1-11: Create ESLint script](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
+      - [Issue FOXFLOW-1-12: Create Prettier script](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
+      - [Issue FOXFLOW-1-13: Create tests script](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
+
+Acceptance Criteria
+A script for running Prettier is created.
+The script simplifies code formatting and helps maintain a uniform code style across the project.
+Issue FOXFLOW-1-14: Create test script
  - [6. Comprehensive README 📝](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#6-comprehensive-readme-)
  - [Useful Links and Resources 🔗](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#useful-links-and-resources-)
