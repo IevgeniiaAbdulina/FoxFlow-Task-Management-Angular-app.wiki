@@ -34,17 +34,17 @@ In the first sprint, the team will focus on setting up the project repository, e
 - Firebase project. [FOXFLOW-1-01](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-01-create-firebase-project) - **40 pts**  💼
 - OAuth Firebase. [FOXFLOW-1-02](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-02-implement-oauth-firebase) - **20 pts** 🔐
 -  App Hosting Firebase [FOXFLOW-1-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-03-implement-app-hosting-firebase)
-- Realtime features Firestore realtime [FOXFLOW-1-03] - **20 pts** 🔄
+- Realtime features Firestore realtime [FOXFLOW-1-04] - **20 pts** 🔄
 
 
 ### 4. Development Environment Configuration (required, 0 points) ⚙️
 
-- Set up and configure an Angular project, supporting both development and production build modes. [FOXFLOW-1-04](description) 📦
-- Configure TypeScript to enforce strong typing and improve code quality throughout the project. [FOXFLOW-1-05](description) 🧮
-- Set up ESLint to enforce consistent coding styles and identify potential issues in the codebase. [FOXFLOW-1-06](description) 📏
-- Configure Prettier to automatically format code, ensuring a consistent and readable code style. [FOXFLOW-1-07](description) ✨
-- Initialize Husky to manage Git hooks, automating tasks such as code formatting and linting checks during the commit process. [FOXFLOW-1-08](description) 🐕
-- Configure Lint-Staged & Sheriff - Clear coding guidelines for a clean and consistent codebase. [FOXFLOW-1-09](description) 🧪
+- Set up and configure an Angular project, supporting both development and production build modes. [FOXFLOW-1-05](description) 📦
+- Configure TypeScript to enforce strong typing and improve code quality throughout the project. [FOXFLOW-1-06](description) 🧮
+- Set up ESLint to enforce consistent coding styles and identify potential issues in the codebase. [FOXFLOW-1-07](description) 📏
+- Configure Prettier to automatically format code, ensuring a consistent and readable code style. [FOXFLOW-1-08](description) ✨
+- Initialize Husky to manage Git hooks, automating tasks such as code formatting and linting checks during the commit process. [FOXFLOW-1-09](description) 🐕
+- Configure Lint-Staged & Sheriff - Clear coding guidelines for a clean and consistent codebase. [FOXFLOW-1-10](description) 🧪
 
 
 ### 5. Development Scripts 🖊️
