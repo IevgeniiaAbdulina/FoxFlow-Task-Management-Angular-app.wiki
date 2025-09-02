@@ -6,17 +6,9 @@ Create a script for running ESLint across the codebase, enabling quick and effic
 
 ***
 
+### Issue FOXFLOW-1-12: Create Prettier script
 
-### Issue FOXFLOW-1-12: Create ESLint script
-
-Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style.
-
-
-***
-
-### Issue FOXFLOW-1-13: Create Prettier script
-
-Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style.
+Create a script to run Prettier across the codebase, simplifying code formatting and ensuring a uniform code style.
 
 #### Acceptance Criteria
 
@@ -25,8 +17,7 @@ Create a script for running Prettier across the codebase, simplifying code forma
 
 ***
 
-
-### Issue FOXFLOW-1-14: Create test script
+### Issue FOXFLOW-1-13: Create test script
 
 Create a script for running Jasmine/Karma tests, streamlining the process of executing tests and generating reports (test coverage) on test outcomes.
 
