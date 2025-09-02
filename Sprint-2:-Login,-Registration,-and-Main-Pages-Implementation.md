@@ -13,13 +13,13 @@
 
 #### 🔗 1. Integration with Authentication Service
 
-- Integrate the login & Registration page with a chosen authentication service (Firebase) to handle user authentication. [FOXFLOW-2_01](description)
-- Implement error handling for failed authentication attempts, such as incorrect input data, and display user-friendly error messages. [FOXFLOW-2_02](description)
+- Integrate the login & Registration page with a chosen authentication service (Firebase) to handle user authentication. [FOXFLOW-2-01](description)
+- Implement error handling for failed authentication attempts, such as incorrect input data, and display user-friendly error messages. [FOXFLOW-2-02](description)
 
 #### 🔄 2. Redirection
 
-- Redirect users to the application's `main` page upon successful login or registration. [FOXFLOW-2_03](description)
-- Redirect users who are already logged in to the main page if they try to access the login or registration page. [FOXFLOW-2_04](description)
+- Redirect users to the application's `main` page upon successful login or registration. [FOXFLOW-2-03](description)
+- Redirect users who are already logged in to the main page if they try to access the login or registration page. [FOXFLOW-2-04](description)
 
 > The `main` page will be completed in Sprint-3. The `main` page has projects and dashboards for logged-in users.
 
