@@ -1,5 +1,5 @@
-# [Technologies & Features](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/home)
-# [Sprint 1: Set up project](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System)
+## [Technologies & Features](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/home)
+## [Sprint 1: Set up project](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System)
  - [1. Repository Setup](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#1--repository-setup-)
  - [2. Task Board Setup (GitHub Projects)](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#2--task-board-setup-github-projects-)
 
@@ -25,5 +25,7 @@
       - [Issue FOXFLOW-1-14: Update readme file description](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README)
       - [Issue FOXFLOW-1-15: Update readme file architecture](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README)
       - [Issue FOXFLOW-1-16: Update readme file performance](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README)
+
+## [Sprint 2: Login and Home](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-2:-Login,-Registration,-and-Main-Pages-Implementation)
 
  - [Useful Links and Resources 🔗](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#useful-links-and-resources-)
