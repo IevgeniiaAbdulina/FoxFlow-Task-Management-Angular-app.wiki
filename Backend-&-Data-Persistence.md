@@ -15,7 +15,7 @@
 
 ### Issue FOXFLOW-1-02: Implement OAuth Firebase
 
-- Configure OAuth weith [Firebase Authentication](https://firebase.google.com/docs/auth).
+- Configure OAuth with [Firebase Authentication](https://firebase.google.com/docs/auth).
 
 ***
 
