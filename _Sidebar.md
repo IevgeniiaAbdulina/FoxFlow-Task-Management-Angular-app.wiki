@@ -21,4 +21,8 @@
       - [Issue FOXFLOW-1-13: Create test script](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
 
  - [6. Comprehensive README](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#6-comprehensive-readme-)
+      - [Issue FOXFLOW-1-14: Update readme file description](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README)
+      - [Issue FOXFLOW-1-15: Update readme file architecture](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README)
+      - [Issue FOXFLOW-1-16: Update readme file performance](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README)
+
  - [Useful Links and Resources 🔗](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#useful-links-and-resources-)
