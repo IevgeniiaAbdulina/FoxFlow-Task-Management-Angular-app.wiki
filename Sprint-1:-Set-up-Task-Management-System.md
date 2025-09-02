@@ -37,14 +37,14 @@ In the first sprint, the team will focus on setting up the project repository, e
 - Realtime features Firestore realtime [FOXFLOW-1-04] - **20 pts** 🔄
 
 
-### 4. Development Environment Configuration (required, 0 points) ⚙️
+### 4. Development Environment Configuration (required, 0 points) ⚙️ [FOXFLOW-1-05](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration)
 
-- Set up and configure an Angular project, supporting both development and production build modes. [FOXFLOW-1-05](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration) 📦
-- Configure TypeScript to enforce strong typing and improve code quality throughout the project. [FOXFLOW-1-06](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration) 🧮
-- Set up ESLint to enforce consistent coding styles and identify potential issues in the codebase. [FOXFLOW-1-07](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration) 📏
-- Configure Prettier to automatically format code, ensuring a consistent and readable code style. [FOXFLOW-1-08](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration) ✨
-- Initialize Husky to manage Git hooks, automating tasks such as code formatting and linting checks during the commit process. [FOXFLOW-1-09](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration) 🐕
-- Configure Lint-Staged & Sheriff - Clear coding guidelines for a clean and consistent codebase. [FOXFLOW-1-10](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration) 🧪
+- Set up and configure an Angular project, supporting both development and production build modes. 📦
+- Configure TypeScript to enforce strong typing and improve code quality throughout the project. 🧮
+- Set up ESLint to enforce consistent coding styles and identify potential issues in the codebase. 📏
+- Configure Prettier to automatically format code, ensuring a consistent and readable code style. ✨
+- Initialize Husky to manage Git hooks, automating tasks such as code formatting and linting checks during the commit process. 🐕
+- Configure Lint-Staged & Sheriff - Clear coding guidelines for a clean and consistent codebase. 🧪
 
 
 ### 5. Development Scripts 🖊️
