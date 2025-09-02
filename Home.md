@@ -69,11 +69,11 @@ User Roles and Permissions | Implement different user roles (admin, member, gues
 
 Feature | Description | Accepted ✅ / Rejected 🚫 / TBD 👀
 -- | -- | --
-Drag-and-Drop Interface | Implement a user-friendly drag-and-drop interface for task management.
-Keyboard Shortcuts | Provide keyboard shortcuts for common actions to improve efficiency.
+Drag-and-Drop Interface | Implement a user-friendly drag-and-drop interface for task management. | ✅
+Keyboard Shortcuts | Provide keyboard shortcuts for common actions to improve efficiency. | ✅
 Customizable Dashboards | Allow users to customize their dashboard layout and widgets.
-Onboarding Tutorials | Include guided tutorials for new users to help them navigate the application.
+Tooltips | Include guided tutorials for new users to help them navigate the application. | ✅
 Search Functionality | Enhance search capabilities to quickly find tasks, projects, or users.
-Mark task Complete | Show success notification or animated image.
+Mark task Complete | Show success notification or animated image. | ✅
 
 
