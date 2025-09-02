@@ -1,5 +1,5 @@
 # [Technologies & Features](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/home)
-# [Sprint 1: Set up Task Management System](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System)
+# [Sprint 1: Set up project](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System)
  - [1. Repository Setup](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#1--repository-setup-)
  - [2. Task Board Setup (GitHub Projects)](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#2--task-board-setup-github-projects-)
 
