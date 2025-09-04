@@ -43,7 +43,7 @@
 - Implement routing for navigation between `login`, `registration`, and `main` pages.
 - Implement a 404 (Not Found) page for invalid route requests.
 
-#### 📋 4. Main Page content [FOXFLOW-2-06]()
+#### 📋 4. Main Page content [FOXFLOW-2-06](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Main-page-Content)
 
 - Short application description.
 - links to GitHub profiles of all authors, the year of creation, the RS School logo, and a link to the Angular course. 
