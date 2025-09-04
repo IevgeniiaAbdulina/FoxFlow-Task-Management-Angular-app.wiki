@@ -55,6 +55,11 @@ In the first sprint, the team will focus on setting up the project repository, e
 - Firebase project. [FOXFLOW-1-04](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-01-create-firebase-project) - **40 pts**  💼
 -  App Hosting Firebase [FOXFLOW-1-05](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-03-implement-app-hosting-firebase)
 
+### 7. Internationalization – up to **20 pts** [FOXFLOW-1-06](link)
+
+- Two languages using Angular i18n or ngx-translate.
+
+
 ### Useful Links and Resources 🔗
 
 1. [Angular - Getting started](https://angular.io/guide/quickstart) 🅰️
