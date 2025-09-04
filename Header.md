@@ -26,7 +26,7 @@ Ability to access the main page for all users.
   - Each link should redirect the user correctly to the corresponding page.
   - No error occurs during the redirection process.
   - The correct page content is displayed after the redirection.
--  Routing Implementation:
+- Routing Implementation:
   - Implement routing for navigation between login, registration, and main pages.
   - Implement a 404 (Not Found) page for invalid route requests.
 
