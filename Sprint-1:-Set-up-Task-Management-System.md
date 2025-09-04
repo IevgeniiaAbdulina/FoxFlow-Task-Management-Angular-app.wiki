@@ -38,19 +38,19 @@ In the first sprint, the team will focus on setting up the project repository, e
 - Initialize Husky to manage Git hooks, automating tasks such as code formatting and linting checks during the commit process. 🐕
 - Configure Lint-Staged & Sheriff - Clear coding guidelines for a clean and consistent codebase. 🧪
 
-### 5. Development Scripts 🖊️ [FOXFLOW-1-02](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
+### 4. Development Scripts 🖊️ [FOXFLOW-1-02](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
 
 - Create a script for running ESLint across the codebase, enabling quick and efficient identification of coding style issues and potential errors. 🐞
 - Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style.  🎨
 - Create a script for running Jasmine/Karma tests, streamlining the process of executing tests and generating reports (test coverage) on test outcomes.  🧾
 
-### 6. Comprehensive README 📝 [FOXFLOW-1-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README)
+### 5. Comprehensive README 📝 [FOXFLOW-1-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README)
 
 - Add a thorough README file in the repository, describing the project, its purpose, and the technology stack used. 📘
 - Clear README with run steps, env variables, and architecture diagram.  - **20 pts**
 - Performance budget in README + measured Lighthouse gains. - **20 pts**
 
-### 3. Backend & Data Persistence – up to 80 pts 💻
+### 6. Backend & Data Persistence – up to 80 pts 💻
 
 - Firebase project. [FOXFLOW-1-04](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-01-create-firebase-project) - **40 pts**  💼
 -  App Hosting Firebase [FOXFLOW-1-05](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-03-implement-app-hosting-firebase)
