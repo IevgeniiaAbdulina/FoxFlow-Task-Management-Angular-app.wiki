@@ -28,7 +28,7 @@
 
 #### Requirements
 
-#### 🎯 1. Criteria for Header. [FOXFLOW-2-03]()
+#### 🎯 1. Criteria for Header. [FOXFLOW-2-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Header)
 
 - Navigation to login and registration pages for unauthorized users.
 - Ability to access the `main` page for all users.
