@@ -22,17 +22,15 @@ Ability to access the main page for all users.
 #### Functionality:
 
 - Centralized Navigation:
-  - Add links to all the functional pages of the application on the main page.
-  - Each link should redirect the user correctly to the corresponding page.
-  - No error occurs during the redirection process.
+  - Add links to each button for navigation to all functional pages of the app.
   - The correct page content is displayed after the redirection.
 - Routing Implementation:
-  - Implement routing for navigation between login, registration, and main pages.
+  - Implement routing for navigation between `login`, `registration`, and `main` pages.
   - Implement a 404 (Not Found) page for invalid route requests.
 
 #### Visual Implementation Ideas:
 
-- Consider using descriptive labels for the links to help users understand where each link will take them. For instance, "Login" for the login page and "Register" for the registration page. 💬 [Angular Material Tooltip](https://material.angular.dev/components/tooltip/overview)
+- Consider using descriptive labels for the links to help users understand where each link will take them. For instance, "Login" for the login page and "Register" for the registration page. 
 
 #### Styling:
 
@@ -52,3 +50,5 @@ Ability to access the main page for all users.
 - Ensure keyboard navigation: Make sure all interactive elements are accessible via keyboard (e.g., tab navigation).
 - Use color contrast guidelines: Ensure text and background colors meet WCAG contrast ratio standards for readability.
 - Provide alt text for images: Include descriptive alt text for all images to assist visually impaired users.
+
+- [Angular Material Tooltip](https://material.angular.dev/components/tooltip/overview)
