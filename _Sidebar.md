@@ -19,8 +19,9 @@
  - [7. Internationalization](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#7-internationalization--up-to-20-pts-foxflow-1-06)
       - [Issue FOXFLOW-1-06: Internationalization](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/7.-Internationalization)
 
- - [Useful Links and Resources 🔗](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#useful-links-and-resources-)
+ [Useful Links and Resources 🔗](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#useful-links-and-resources-)
 
 ## [Sprint 2: Login and Home Page](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-2:-Login,-Registration,-and-Main-Pages-Implementation)
 
- - [Authentication Service]()
+ - [1. Authentication Service](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-2:-Login,-Registration,-and-Main-Pages-Implementation#-1-integration-with-the-authentication-service-foxflow-2-01)
+      - [Issue FOXFLOW-2-01: Authentication](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Authentication-Service)
