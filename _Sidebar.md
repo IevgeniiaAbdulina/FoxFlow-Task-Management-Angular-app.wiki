@@ -25,5 +25,6 @@
 
  - [1. Authentication Service](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-2:-Login,-Registration,-and-Main-Pages-Implementation#-1-integration-with-the-authentication-service-foxflow-2-01)
       - [Issue FOXFLOW-2-01: Authentication](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Authentication-Service)
+      - [Issue FOXFLOW-2-02: Redirection](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Login-Redirection)
       - [Issue FOXFLOW-2-03: Header](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Header)
       - [FOXFLOW-2-06: Create Main content](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Main-page-Content)
