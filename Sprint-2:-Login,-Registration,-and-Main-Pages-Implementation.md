@@ -16,7 +16,7 @@
 - Integrate the login & Registration page with a chosen authentication service (Firebase) to handle user authentication.
 - Implement error handling for failed authentication attempts, such as incorrect input data, and display user-friendly error messages.
 
-#### 🔄 2. Redirection. [FOXFLOW-2-02]()
+#### 🔄 2. Redirection. [FOXFLOW-2-02](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Login-Redirection)
 
 - Redirect users to the application's `home` page upon successful login or registration.
 - Redirect users who are already logged in to the `home` page if they try to access the `login` or `registration` page.
