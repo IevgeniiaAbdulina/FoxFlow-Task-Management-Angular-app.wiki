@@ -11,7 +11,7 @@
 
 #### Requirements
 
-#### 🔗 1. Integration with the Authentication Service. [FOXFLOW-2-01](description)
+#### 🔗 1. Integration with the Authentication Service. [FOXFLOW-2-01](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Authentication-Service)
 
 - Integrate the login & Registration page with a chosen authentication service (Firebase) to handle user authentication.
 - Implement error handling for failed authentication attempts, such as incorrect input data, and display user-friendly error messages.
