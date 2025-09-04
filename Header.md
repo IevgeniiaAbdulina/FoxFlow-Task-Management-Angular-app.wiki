@@ -1,6 +1,6 @@
 ## Criteria for Header.
 
-1. - [ ] FOXFLOW-2-03: Criteria for Header. 
+1. - [ ] FOXFLOW-2-03: Create Header. 
 
 Navigation to login and registration pages for unauthorized users.
 Ability to access the main page for all users.
@@ -21,7 +21,7 @@ Ability to access the main page for all users.
 
 #### Styling:
 
-- Use CSS or [Angular Material](https://material.angular.dev/components/categories) to style the header for a clean and modern look.
+- Use SCSS or [Angular Material](https://material.angular.dev/components/categories) to style the header for a clean and modern look.
 - Ensure proper spacing and alignment of elements.
 
 #### Responsiveness:
