@@ -29,15 +29,7 @@ In the first sprint, the team will focus on setting up the project repository, e
 
 ### 2. ✅ Task Board Setup (GitHub Projects) 📋
 
-### 3. Backend & Data Persistence – up to 80 pts 💻
-
-- Firebase project. [FOXFLOW-1-01](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-01-create-firebase-project) - **40 pts**  💼
-- OAuth Firebase ❗**Move to Sprint-2**. [FOXFLOW-1-02](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-02-implement-oauth-firebase) - **20 pts** 🔐
--  App Hosting Firebase [FOXFLOW-1-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-03-implement-app-hosting-firebase)
-- Realtime features Firestore realtime [FOXFLOW-1-04] - **20 pts** 🔄
-
-
-### 4. Development Environment Configuration (required, 0 points) ⚙️ [FOXFLOW-1-05](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration)
+### 3. Development Environment Configuration (required, 0 points) ⚙️ [FOXFLOW-1-01](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Environment-Configuration)
 
 - Set up and configure an Angular project, supporting both development and production build modes. 📦
 - Configure TypeScript to enforce strong typing and improve code quality throughout the project. 🧮
@@ -46,18 +38,22 @@ In the first sprint, the team will focus on setting up the project repository, e
 - Initialize Husky to manage Git hooks, automating tasks such as code formatting and linting checks during the commit process. 🐕
 - Configure Lint-Staged & Sheriff - Clear coding guidelines for a clean and consistent codebase. 🧪
 
+### 5. Development Scripts 🖊️ [FOXFLOW-1-02](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts)
 
-### 5. Development Scripts 🖊️
+- Create a script for running ESLint across the codebase, enabling quick and efficient identification of coding style issues and potential errors. 🐞
+- Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style.  🎨
+- Create a script for running Jasmine/Karma tests, streamlining the process of executing tests and generating reports (test coverage) on test outcomes.  🧾
 
-- Create a script for running ESLint across the codebase, enabling quick and efficient identification of coding style issues and potential errors. [FOXFLOW-1-11](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts) 🐞
-- Create a script for running Prettier across the codebase, simplifying code formatting and ensuring uniform code style. [FOXFLOW-1-12](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts) 🎨
-- Create a script for running Jasmine/Karma tests, streamlining the process of executing tests and generating reports (test coverage) on test outcomes. [FOXFLOW-1-13](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Development-Scripts) 🧾
+### 6. Comprehensive README 📝 [FOXFLOW-1-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README)
 
-### 6. Comprehensive README 📝
+- Add a thorough README file in the repository, describing the project, its purpose, and the technology stack used. 📘
+- Clear README with run steps, env variables, and architecture diagram.  - **20 pts**
+- Performance budget in README + measured Lighthouse gains. - **20 pts**
 
-- Add a thorough README file in the repository, describing the project, its purpose, and the technology stack used. [FOXFLOW-1-14](description) 📘
-- Clear README with run steps, env variables, and architecture diagram. [FOXFLOW-1-15](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README) - **20 pts**
-- Performance budget in README + measured Lighthouse gains. [FOXFLOW-1-16](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Comprehensive-README) - **20 pts**
+### 3. Backend & Data Persistence – up to 80 pts 💻
+
+- Firebase project. [FOXFLOW-1-04](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-01-create-firebase-project) - **40 pts**  💼
+-  App Hosting Firebase [FOXFLOW-1-05](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Backend-&-Data-Persistence#issue-foxflow-1-03-implement-app-hosting-firebase)
 
 ### Useful Links and Resources 🔗
 
