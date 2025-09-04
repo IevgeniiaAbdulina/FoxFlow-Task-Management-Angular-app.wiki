@@ -20,8 +20,6 @@
 
 - Redirect users to the application's `home` page upon successful login or registration.
 - Redirect users who are already logged in to the `home` page if they try to access the `login` or `registration` page.
-- Implement routing for navigation between login, registration, and main pages.
-- Implement a 404 (Not Found) page for invalid route requests.
 
 > The task of creating a "home" page is below. The `home` page has projects and dashboards for logged-in users.
 
@@ -34,6 +32,8 @@
 
 - Navigation to login and registration pages for unauthorized users.
 - Ability to access the `main` page for all users.
+- Implement routing for navigation between login, registration, and main pages.
+- Implement a 404 (Not Found) page for invalid route requests.
 
 #### 📋 2. Main Page content [FOXFLOW-2-04](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Main-page-Content)
 
