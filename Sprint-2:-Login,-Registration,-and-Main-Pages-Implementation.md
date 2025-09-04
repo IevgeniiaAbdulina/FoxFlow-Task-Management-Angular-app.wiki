@@ -38,7 +38,10 @@
 #### 📋 2. Main Page content [FOXFLOW-2-04](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Main-page)
 
 - Short application description.
-- links to GitHub profiles of all authors, the year of creation, the RS School logo, and a link to the Angular course. 
+- List the main goals of the application.
+- Describe the user experience, emphasizing ease of use and intuitive navigation.
+- Create a Team Section and add links to GitHub profiles of all authors.
+- Add the year of creation, the RS School logo, and a link to the Angular course. 
    Use accessible images (alt text) and clear links. 
    Logo: https://rs.school/_next/static/media/rss-logo.c19ce1b4.svg Course: https://rs.school/courses/angular
 
