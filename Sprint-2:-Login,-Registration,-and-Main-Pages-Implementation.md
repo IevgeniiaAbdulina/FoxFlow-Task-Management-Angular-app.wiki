@@ -1,11 +1,11 @@
-## Sprint 2: Login and Home Pages Implementation
+## Sprint 2: Login and Main Pages Implementation
 
 🔧 Working with the Repository
 
-- Create a new branch for the current sprint `release/login-home` from the previous sprint's branch `develop`.
+- Create a new branch for the current sprint `release/login-main` from the previous sprint's branch `develop`.
 - Merge all feature branches into the current sprint's branch.
-- At the end of the sprint, create a pull request from the current sprint's branch `release/login-home` to the previous sprint's branch `develop`.
-- Once the pull request has been reviewed and approved, merge the `release/login-home` branch into the `develop` branch.
+- At the end of the sprint, create a pull request from the current sprint's branch `release/login-main` to the previous sprint's branch `develop`.
+- Once the pull request has been reviewed and approved, merge the `release/login-main` branch into the `develop` branch.
 
 ### Login & Registration Page Implementation
 
@@ -24,21 +24,21 @@
 > The `main` page will be completed in Sprint-3. The `main` page has projects and dashboards for logged-in users.
 
 
-### 🖥️ Home Page Enhancements
+### 🖥️ Main Page Enhancements
 
 #### 🎯 Criteria for Header. [FOXFLOW-2-03]()
 
 - Navigation to login and registration pages for unauthorized users.
-- Ability to access the `home` page for all users.
+- Ability to access the `main` page for all users.
 
 #### 🌐 Centralized Navigation. [FOXFLOW-2-04]()
 
-- Add links to all the functional pages of the application on the `home` page.
+- Add links to all the functional pages of the application on the `main` page.
 - Each link should redirect the user correctly to the corresponding page.
 
 #### 🚦 Routing Implementation. [FOXFLOW-2-05]()
 
-- Implement routing for navigation between `login`, `registration`, and `home` pages.
+- Implement routing for navigation between `login`, `registration`, and `main` pages.
 - Implement a 404 (Not Found) page for invalid route requests.
 
 #### 📋 Page content [FOXFLOW-2-06]()
@@ -48,7 +48,7 @@
    Use accessible images (alt text) and clear links. 
    Logo: https://rs.school/_next/static/media/rss-logo.c19ce1b4.svg Course: https://rs.school/courses/angular
 
-> Home page content, like the About page. Available to unauthorized users.
+> Main page content, like the About page. Available to unauthorized users.
 
 ### 📚 Useful Links and Resources
 
