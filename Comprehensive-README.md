@@ -1,6 +1,8 @@
 ## Comprehensive README 📝
 
-### Issue FOXFLOW-1-14: Update readme file description
+### Issue FOXFLOW-1-03: 
+
+1.  - [ ] Update the README file description
 
 - Update the README file in the repository, providing a comprehensive description of the project, its purpose, and the technology stack used.
 - Clearly document all available scripts (e.g., for running ESLint, Prettier, and Jasmine/Karma tests) and their usage in the README file.
@@ -13,15 +15,13 @@
 - Available scripts: ESLint, Prettier, and Jasmine/Karma tests in the project.
 - Set up project locally.
 
-*** 
 
-### Issue FOXFLOW-1-15: Update readme file architecture
+2.  - [ ] Update the README file architecture
 
 Clear README with run steps, env variables, and architecture diagram. - **20 pts**
 
-*** 
 
-### Issue FOXFLOW-1-16: Update readme file performance
+3.  - [ ] Update the README file performance
 
 Performance budget in README + measured Lighthouse gains. - **20 pts**
 
