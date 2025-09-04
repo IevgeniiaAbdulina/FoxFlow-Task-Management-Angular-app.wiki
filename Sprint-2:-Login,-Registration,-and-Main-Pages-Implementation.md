@@ -33,17 +33,7 @@
 - Navigation to login and registration pages for unauthorized users.
 - Ability to access the `main` page for all users.
 
-#### 🌐2.  Centralized Navigation. [FOXFLOW-2-04]()
-
-- Add links to all the functional pages of the application on the `main` page.
-- Each link should redirect the user correctly to the corresponding page.
-
-#### 🚦 3. Routing Implementation. [FOXFLOW-2-05]()
-
-- Implement routing for navigation between `login`, `registration`, and `main` pages.
-- Implement a 404 (Not Found) page for invalid route requests.
-
-#### 📋 4. Main Page content [FOXFLOW-2-06](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Main-page-Content)
+#### 📋 2. Main Page content [FOXFLOW-2-04](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Main-page-Content)
 
 - Short application description.
 - links to GitHub profiles of all authors, the year of creation, the RS School logo, and a link to the Angular course. 
