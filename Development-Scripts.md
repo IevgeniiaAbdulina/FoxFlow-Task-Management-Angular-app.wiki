@@ -1,12 +1,12 @@
 ## Development Scripts 🖊️
 
-### Issue FOXFLOW-1-11: Create ESLint script
+### Issue FOXFLOW-1-02: 
 
-Create a script for running ESLint across the codebase, enabling quick and efficient identification of coding style issues and potential errors.
+1.  - [ ] Create ESLint script
 
-***
+Create a script to run ESLint across the codebase, enabling the quick and efficient identification of coding style issues and potential errors.
 
-### Issue FOXFLOW-1-12: Create Prettier script
+2.  - [ ] Create Prettier script
 
 Create a script to run Prettier across the codebase, simplifying code formatting and ensuring a uniform code style.
 
@@ -15,9 +15,8 @@ Create a script to run Prettier across the codebase, simplifying code formatting
 - A script for running Prettier is created.
 - The script simplifies code formatting and helps maintain a uniform code style across the project.
 
-***
 
-### Issue FOXFLOW-1-13: Create test script
+3.  - [ ] Create test script
 
 Create a script for running Jasmine/Karma tests, streamlining the process of executing tests and generating reports (test coverage) on test outcomes.
 
