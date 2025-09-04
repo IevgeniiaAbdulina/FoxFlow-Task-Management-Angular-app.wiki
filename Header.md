@@ -19,6 +19,21 @@ Ability to access the main page for all users.
 - Theme switch (dark/light) Icon-toggle:
   - Add an icon button for changing the application theme (e.g., a Light Mode & Dark Mode).
 
+#### Functionality:
+
+- Centralized Navigation:
+  - Add links to all the functional pages of the application on the main page.
+  - Each link should redirect the user correctly to the corresponding page.
+  - No error occurs during the redirection process.
+  - The correct page content is displayed after the redirection.
+-  Routing Implementation:
+  - Implement routing for navigation between login, registration, and main pages.
+  - Implement a 404 (Not Found) page for invalid route requests.
+
+#### Visual Implementation Ideas:
+
+- Consider using descriptive labels for the links to help users understand where each link will take them. For instance, "Login" for the login page and "Register" for the registration page. 💬 [Angular Material Tooltip](https://material.angular.dev/components/tooltip/overview)
+
 #### Styling:
 
 - Use SCSS or [Angular Material](https://material.angular.dev/components/categories) to style the header for a clean and modern look.
