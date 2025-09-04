@@ -1,7 +1,9 @@
 ## Backend & Data Persistence – up to 80 pts 💻
 
 
-### Issue FOXFLOW-1-01: Create Firebase project
+### Issue FOXFLOW-1-04: 
+
+1. - [ ] Create Firebase project
 
 - Configure Firebase [Firebase Console](https://console.firebase.google.com/).
 - Add Firebase to the project.
@@ -13,12 +15,8 @@
 
 ***
 
-### Issue FOXFLOW-1-02: Implement OAuth Firebase
+### Issue FOXFLOW-1-05: 
 
-- Configure OAuth with [Firebase Authentication](https://firebase.google.com/docs/auth).
-
-***
-
-### Issue FOXFLOW-1-03: Implement App Hosting Firebase
+1. - [ ] Implement App Hosting Firebase
 
 - Configure [Firebase App Hosting](https://firebase.google.com/docs/app-hosting).
