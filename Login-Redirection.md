@@ -15,7 +15,6 @@ Redirect users to the application's `home` page upon successful login, allowing 
 - Implement a function, service, or route guard in your application that checks whether a user is already authenticated when a user attempts to visit the login page.
 - Make sure that the user's authentication state is preserved during the redirection process, allowing them to stay logged in when accessing the `home`  page.
 - If the user is authenticated, redirect them to the `home` page, preventing access to the login page while they are logged in.
-- Update the URL in the address bar to reflect the correct URL for the `home` page (e.g., "/home") for authenticated users redirected from the login page.
 - Ensure that the browser's navigation (history) is updated correctly when redirecting authenticated users to the `home` page.
 
 #### Handle Authentication Token:
