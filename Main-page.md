@@ -1,6 +1,6 @@
 ## Criteria for Main page Content.
 
-1. - [ ] FOXFLOW-2-06: Create Main content.
+1. - [ ] FOXFLOW-2-04: Create Main content.
 
 The "Main" page should contain a short description of the application.
 Main page content, like the About page. Available to unauthorized users.
