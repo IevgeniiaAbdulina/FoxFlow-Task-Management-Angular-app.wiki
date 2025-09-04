@@ -6,8 +6,8 @@ Redirect users to the application's `home` page upon successful login, allowing 
 
 #### URL Change and Redirection Tasks:
 
-- Implement a function or module in your application that handles successful authentication by redirecting users from the login page to the `home` page.
-- Update the URL in the address bar to reflect the correct URL for the main page (e.g., "/home") upon successful login and redirection.
+- Implement a function or module in your application that redirects users from the login page to the `home` page.
+- Update the URL in the address bar to reflect the correct URL for the `home` page (e.g., "/home") upon successful login and redirection.
 - Ensure that the browser's navigation (history) is updated correctly when redirecting users to the main page, allowing them to use the back button to navigate to the previous page if necessary.
 - Make sure that the user's authentication state is preserved during the redirection process, allowing them to stay logged in when accessing the `home`  page.
 
