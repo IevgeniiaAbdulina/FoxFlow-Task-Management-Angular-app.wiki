@@ -19,4 +19,4 @@ Redirect users to the application's `home` page upon successful login, allowing 
 
 #### Handle Authentication Token:
 
-- Obtain the authentication token securely after a successful login attempt, allowing for seamless user authentication across the application.
+- Obtain the authentication token securely after a successful login.
