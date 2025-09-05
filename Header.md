@@ -27,6 +27,9 @@ Ability to access the main page for all users.
 - Routing Implementation:
   - Implement routing for navigation between `login`, `registration`, and `main` pages.
   - Implement a 404 (Not Found) page for invalid route requests.
+> Note: Functional routes with lazy loadComponent - 25 pts
+>
+> Error route and 404 page, safe redirects - 10 pts
 
 #### Visual Implementation Ideas:
 
