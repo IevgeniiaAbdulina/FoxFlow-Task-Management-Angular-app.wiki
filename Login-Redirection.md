@@ -17,6 +17,8 @@ Redirect users to the application's `home` page upon successful login, allowing 
 - If the user is authenticated, redirect them to the `home` page, preventing access to the login page while they are logged in.
 - Ensure that the browser's navigation (history) is updated correctly when redirecting authenticated users to the `home` page.
 
+> Note: Guards/resolvers with typed data - 20 pts
+
 #### Handle Authentication Token:
 
 - Obtain the authentication token securely after a successful login.
