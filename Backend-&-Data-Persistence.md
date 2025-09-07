@@ -1,12 +1,12 @@
-## Backend & Data Persistence – up to 80 pts 💻
+## Backend
 
-
-### Issue FOXFLOW-1-04: 
-
-1. - [ ] Create Firebase project
+- [x] Create Firebase project
 
 - Configure Firebase [Firebase Console](https://console.firebase.google.com/).
 - Add Firebase to the project.
+
+#### 11) Backend & Data Persistence – up to 80 pts
+- [x] Your own backend (NestJS/Express) or Firebase (Firestore/Auth/Storage) with docs - 40 pts
 
 #### Useful Links 🔗
 
