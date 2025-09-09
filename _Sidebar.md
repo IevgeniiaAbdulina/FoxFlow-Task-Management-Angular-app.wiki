@@ -21,7 +21,7 @@
 
  [Useful Links and Resources 🔗](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#useful-links-and-resources-)
 
-## [Sprint 2: Login and Home Page](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-2:-Login,-Registration,-and-Main-Pages-Implementation)
+## [Sprint 2: Login & Home Page](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-2:-Login,-Registration,-and-Main-Pages-Implementation)
 
  - [1. Authentication Service](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-2:-Login,-Registration,-and-Main-Pages-Implementation#-1-integration-with-the-authentication-service-foxflow-2-01)
       - [Issue FOXFLOW-2-01: Authentication](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Authentication-Service)
@@ -29,4 +29,4 @@
       - [Issue FOXFLOW-2-03: Header](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Header)
       - [Issue FOXFLOW-2-04: Create Main content](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Main-page)
 
-## [Sprint 3: Home, Project Pages](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-3:-Home,-Project-Pages-Implementation)
+## [Sprint 3: Home & Project Pages](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-3:-Home,-Project-Pages-Implementation)
