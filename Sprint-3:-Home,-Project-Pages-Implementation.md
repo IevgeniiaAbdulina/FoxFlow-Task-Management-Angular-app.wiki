@@ -29,11 +29,22 @@
 - Create method to Edit task title.
 - Create method to Delete task.
 
-### 3. Home Page Implementation [FOXFLOW-3-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki)
+### 3. NgRx Project Store [FOXFLOW-3-03]()
+
+#### Requirements 
+
+- Create a Project Store.
+- Create a Project Reducer. 
+- Create a Project actions.
+- Create a Project selectors.
+- Create a Project effects.
+
+### 4. Home Page Implementation [FOXFLOW-3-04](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki)
 
 #### Requirements
 
-#### 1. 
+- Home page view template
+- Project view header
 
 Sidebar 
 Home button
@@ -47,11 +58,10 @@ On the right side
 "User" icon button 
 "Add" members icon button
 
-#### 2. 
+##### 2. 
 
-#### 3. 
+##### 3. 
 
-Tasks list
 Home page view template + Project view header
 Project view template List board
 Project view Kanban board
