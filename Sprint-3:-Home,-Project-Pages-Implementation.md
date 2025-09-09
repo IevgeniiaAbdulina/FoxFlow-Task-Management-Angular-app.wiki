@@ -46,40 +46,26 @@
 - Home page view template
 - Project view header
 
-Sidebar 
-Home button
-Projects list
-Team (optional)
-Header
-On the left side 
-"Menu" icon button (show/hide sidebar)
-"Create" button (create new project/task)
-On the right side 
-"User" icon button 
-"Add" members icon button
+### 5. Project view template List board  [FOXFLOW-3-05]() 
 
-##### 2. 
+#### Requirements
 
-##### 3. 
+- fff
 
-Home page view template + Project view header
-Project view template List board
-Project view Kanban board
-Task details template
-Reusable components
-Project Services (http requests, test with Postman) (1 )
-get project data from firebase
-Add project
-Rename project name
-Delete project
-Task Service (http requests, test with Postman)
-Add task
-Edit task
-Delete task
+### 6. Project view Kanban board  [FOXFLOW-3-06]()
 
-NgRx Store 
-Project Store
-Project Reducer 
-Project actions
-Project selectors
-Project effects
+#### Requirements
+
+- fff
+
+### 7. Task details template  [FOXFLOW-3-07]() 
+
+#### Requirements
+
+- fff
+
+### 8. Reusable components [FOXFLOW-3-08]()
+
+#### Requirements
+
+- fff
