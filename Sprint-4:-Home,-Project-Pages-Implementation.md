@@ -1,4 +1,4 @@
-## Sprint 3: Home and Project Pages Implementation
+## Sprint 4: Home and Project Pages Implementation
 
 🔧 Working with the Repository
 
@@ -7,7 +7,7 @@
 - At the end of the sprint, create a pull request from the current sprint's branch `release/home-project` to the previous sprint's branch `develop`.
 - Once the pull request has been reviewed and approved, merge the `release/home-project` branch into the `develop` branch.
 
-### Project Services [FOXFLOW-3-01](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki)
+### Project Services [FOXFLOW-4-01](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki)
 (HTTP requests, test with Postman)
 
 #### Requirements
