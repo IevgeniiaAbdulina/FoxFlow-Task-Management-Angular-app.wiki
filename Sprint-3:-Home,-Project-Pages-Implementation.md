@@ -15,6 +15,7 @@
 - Set up Firebase test Collection for the `Project`
 - Define `Project` model.
 - Set up `poroject-service` to retrieve project data from firebase backend.
+ - Create method to get Project data.
  - Create method to Add project.
  - Create method to Rename project name.
  - Create method to Delete project.
