@@ -28,3 +28,5 @@
       - [Issue FOXFLOW-2-02: Redirection](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Login-Redirection)
       - [Issue FOXFLOW-2-03: Header](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Header)
       - [Issue FOXFLOW-2-04: Create Main content](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Main-page)
+
+## [Sprint 3: Home, Project Pages](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-3:-Home,-Project-Pages-Implementation)
