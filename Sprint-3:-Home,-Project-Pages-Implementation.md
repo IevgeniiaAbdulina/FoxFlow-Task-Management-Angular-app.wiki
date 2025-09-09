@@ -1,4 +1,4 @@
-## Sprint 4: Home and Project Pages Implementation
+## Sprint 3: Home and Project Pages Implementation
 
 🔧 Working with the Repository
 
@@ -7,21 +7,28 @@
 - At the end of the sprint, create a pull request from the current sprint's branch `release/home-project` to the previous sprint's branch `develop`.
 - Once the pull request has been reviewed and approved, merge the `release/home-project` branch into the `develop` branch.
 
-### Project Services [FOXFLOW-4-01](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki)
+### 1. Project Service [FOXFLOW-3-01](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki)
 (HTTP requests, test with Postman)
 
 #### Requirements
 
 - Set up Firebase test Collection for the `Project`
 - Define `Project` model.
-- Set up 
-get project data from firebase
-Add project
-Rename project name
-Delete project
+- Set up `poroject-service` to retrieve project data from firebase backend.
+ - Create method to Add project.
+ - Create method to Rename project name.
+ - Create method to Delete project.
 
+### 2. Task Service [FOXFLOW-3-02]()
+(http requests, test with Postman)
 
-### Home Page Implementation [FOXFLOW-3-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki)
+#### Requirements
+
+- Create method to Add task.
+- Create method to Edit task title.
+- Create method to Delete task.
+
+### 3. Home Page Implementation [FOXFLOW-3-03](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki)
 
 #### Requirements
 
