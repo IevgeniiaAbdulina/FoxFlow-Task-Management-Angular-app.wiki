@@ -68,4 +68,10 @@
 
 #### Requirements
 
-- fff
+- "New task" primary button.
+- Due date icon button.
+- Datepicker UI element.
+- Assignee member icon button.
+- Priority Label UI element. (optional)
+- Project icon (optional)
+- Completed task ✅ checkbox.
