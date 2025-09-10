@@ -8,7 +8,7 @@
 - Once the pull request has been reviewed and approved, merge the `release/home-project` branch into the `develop` branch.
 
 ### 1. Project Service [FOXFLOW-3-01]()
-(HTTP requests, test with Postman, Firebase connection)
+(HTTP requests, Firebase connection)
 
 #### Requirements
 
