@@ -21,7 +21,7 @@
  - Create a method to Delete project.
 
 ### 2. Task Service [FOXFLOW-3-02]()
-(HTTP requests, test with Postman, Firebase connection)
+(HTTP requests, Firebase connection)
 
 #### Requirements
 
