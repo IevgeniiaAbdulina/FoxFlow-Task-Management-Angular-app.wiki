@@ -1,4 +1,5 @@
 ## [FOXFLOW DEMO](https://foxflowangular2025.web.app/)
+## [FOXFLOW GitHub app Developer Settings](https://github.com/settings/applications/3164274)
 ## [Technologies & Features](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/home)
 ## [Sprint 1: Set up project](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System)
  - [1. Repository Setup](https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/wiki/Sprint-1:-Set-up-Task-Management-System#1--repository-setup-)
