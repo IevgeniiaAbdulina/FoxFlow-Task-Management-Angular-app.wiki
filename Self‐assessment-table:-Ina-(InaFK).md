@@ -15,8 +15,7 @@
 
 Area | Item | Points | Evidence
 -- | -- | -- | --
-Signals 				& Reactivity | AuthLayoutComponent 				(sidebar 				close/open; breakpointObserver) 				toSignal(), 				signal(), viewChild 				  				 				HomePage 				(get projects) 				toSignal() 				  				 				SidebarComponent 				toSignal(), 				signal() | 30 | https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/pull/134
-HeaderComponent 				(theme 				toggle (dark/light)) 				signal() | 5 | https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/pull/128
+Signals 				& Reactivity | AuthLayoutComponent 				(sidebar 				close/open; breakpointObserver) 				toSignal(), 				signal(), viewChild 				  				 				HomePage 				(get projects) 				toSignal() 				  				 				SidebarComponent 				toSignal(), 				signal() 				  				 				HeaderComponent 				(theme 				toggle (dark/light)) 				signal() | 35 | https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/pull/134 				  				 				https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/pull/128
 Performance 				awareness | SidebarComponent use track with @for | 10 | https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/pull/134
 Routing 				& Navigation | Functional 				routes with lazy loadComponent 				 Error 				route and 404 				page, 				safe redirects | 35 | https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/pull/128
 Testing | Unit 				tests for 				key service with edge cases | 10 | https://github.com/IevgeniiaAbdulina/FoxFlow-Task-Management-Angular-app/pull/158
