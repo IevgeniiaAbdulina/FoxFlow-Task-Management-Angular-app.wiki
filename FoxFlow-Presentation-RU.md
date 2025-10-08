@@ -6,7 +6,7 @@
 
 <details>
 
-<summary> Роль в проекте </summary>
+<summary> Completed tasks </summary>
 
 0. Set up GitHub Projects, task distribution, and documentation.
 1. FOXFLOW-1-01: Development Environment Configuration.
@@ -47,7 +47,7 @@
 
 <details>
 
-<summary> Роль в проекте </summary>
+<summary> Completed tasks </summary>
 
 1. FOXFLOW-1-05: App Hosting Firebase
     * Configure Firebase Hosting.
@@ -78,7 +78,7 @@
 
 <details>
 
-<summary> Роль в проекте </summary>
+<summary> Completed tasks </summary>
 
 1. FOXFLOW-1-04: Firebase project
     * Configure Firebase [Firebase Console].
