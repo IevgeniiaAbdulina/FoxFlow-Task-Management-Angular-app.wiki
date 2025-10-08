@@ -236,3 +236,77 @@ src/
 ## Architecture diagram
 
 <img width="1011" height="607" alt="architecture-diagram" src="https://github.com/user-attachments/assets/33b220ae-3497-4d90-ac2a-e8bccaa929d8" />
+
+
+---
+
+## Screenshots
+
+<details>
+
+<summary> Main Page </summary>
+
+<img width="960" height="510" alt="main-page" src="https://github.com/user-attachments/assets/cd75e270-c3f3-4f69-95ff-2b9b6f208f6a" />
+
+</details>
+
+<details>
+
+<summary> Page Not Found (404) </summary>
+
+<img width="960" height="510" alt="page-not-found" src="https://github.com/user-attachments/assets/04577046-267e-4d1e-a812-dc4965e93c4f" />
+
+</details>
+
+<details>
+
+<summary> Log in Page </summary>
+
+<img width="960" height="510" alt="log-in-page" src="https://github.com/user-attachments/assets/d1eda4ee-c018-4554-9588-0825c0004fcd" />
+
+</details>
+
+<details>
+
+<summary> Sign up Page </summary>
+
+<img width="960" height="510" alt="sign-up-page" src="https://github.com/user-attachments/assets/21c28417-432f-409e-a54f-2333edabc541" />
+
+</details>
+
+<details>
+
+<summary> Home Page with projects </summary>
+
+<img width="960" height="510" alt="home-page" src="https://github.com/user-attachments/assets/23a43c5c-3839-4820-814f-3d697500999b" />
+
+</details>
+
+<details>
+
+<summary> Kanban Board Page </summary>
+
+<img width="960" height="510" alt="kanban-page" src="https://github.com/user-attachments/assets/7d32e46c-b21f-4d67-9792-c528920f7107" />
+
+</details>
+
+<details>
+
+<summary> Task Details </summary>
+
+<img width="960" height="510" alt="task-deteils" src="https://github.com/user-attachments/assets/97a36f91-12bf-44ef-bb63-48b8f6885a50" />
+
+</details>
+
+---
+
+## Test coverage
+<img width="1882" height="915" alt="image" src="https://github.com/user-attachments/assets/2ae75efe-9615-4114-9b58-504106452815" />
+<img width="1877" height="700" alt="image" src="https://github.com/user-attachments/assets/04b68f5f-eff1-403c-a896-aa756bbb940a" />
+
+
+---
+
+## Lighthouse numbers
+
+<img width="781" height="177" alt="Lighthouse-report" src="https://github.com/user-attachments/assets/1738f13b-fb19-455e-81c4-d7f7e9494582" />
