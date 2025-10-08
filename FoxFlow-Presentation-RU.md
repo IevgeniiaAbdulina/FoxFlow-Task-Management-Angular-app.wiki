@@ -65,7 +65,7 @@
 4. FOXFLOW-3-04: Home Page Implementation 
     * Header for authorized users. 
     * Sidebar with projects list.
-5. FOXFLOW-3-17: Unit Testing
+5. FOXFLOW-3-17: Unit Testing services.
 
 </details>
 
