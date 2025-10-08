@@ -23,7 +23,7 @@
     * Login & Registration page
     * Complex form with custom validators
     * Implement error handling
-    * Handle user authentication (Firebase Auth and User)
+    * Handle user authentication (Firebase authentication state observer and get user data)
 5. FOXFLOW-2-02: Redirection.
     * AuthGuard & IsLoggedGuard.
     * Notification Service.
