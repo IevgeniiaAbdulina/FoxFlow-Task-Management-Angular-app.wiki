@@ -5,6 +5,29 @@ Role: Team Lead
 
 <summary> Роль в проекте </summary>
 
+1.
+
+</details>
+
+2. Ina Flaryanovich-Kukharava
+Role: Developer
+
+<details>
+
+<summary> Роль в проекте </summary>
+
+1.
+
+</details>
+
+3. Olga Rekun
+Role: Developer
+
+
+<details>
+
+<summary> Роль в проекте </summary>
+
 1. FOXFLOW-1-04: Firebase project
     * Configure Firebase [Firebase Console].
     * Add Firebase to the project.
@@ -26,13 +49,7 @@ Role: Team Lead
 
 </details>
 
-2. Ina Flaryanovich-Kukharava
-Role: Developer
-
-3. Olga Rekun
-Role: Developer
-
-
+---
 # FoxFlow 
 — это интуитивно понятное приложение для управления задачами, разработанное для оптимизации рабочего процесса  <br/>и повышения производительности.
 
