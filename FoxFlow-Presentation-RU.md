@@ -108,3 +108,56 @@
 
 ---
 
+### Built With
+
+- Angular CLI: 20.2.1
+- Node: 24.7.0
+- Package Manager: npm 10.9.2
+
+FoxFlow is built using a modern tech stack that includes:
+
+- ✅ Angular - Frontend framework for building the UI.
+- ✅ TypeScript - Programming language for Angular development.
+- ✅ Firebase - Backend services including Firestore for database, Authentication, and Hosting.
+- ✅ OAuth - Secure authentication for user login.
+- ✅ RxJS - For reactive programming in Angular.
+- ✅ SCSS - stylesheets using the Angular CLI.
+- ✅ Angular Material - For responsive UI design.
+- ✅ Google Fonts & Icons & custom icons.
+- ✅ ESLint, Prettier, Husky, Lint-Staged - Clear coding guidelines for a clean and consistent codebase.
+- ✅ Testing Jasmine/Karma - unit tests for core logic.
+- ✅ `ngx-translate` — Angular Translation Library.
+
+## Roadmap
+
+| Done | Feature                                    | Description                                                                                                               |
+|------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------| 
+| ✅    | User Authentication                        | Implement OAuth for secure login and user management. Google, GitHub (OAuth)                                              |
+| 📊   | **Boards:**                                |
+| 🔲   | List Board                                 | Organize tasks in a powerful table.                                                                                       |
+| ✅    | Kanban Board                               | Track work in a Kanban view.                                                                                              |
+| 🔲   | Analytics Dashboard                        | Generate real-time reports with customizable charts. (Use Signals & Reactivity)                                           |
+| 🎯   | **Actions:**                               |
+| ✅    | Task Creation and Assignment               | Users can create tasks, assign them to team members, and set deadlines.                                                   |
+| 🔲   | Subtasks                                   | Allow users to break down tasks into smaller, manageable subtasks.                                                        |
+| 🔲   | Search and Filter                          | Enable users to search and filter tasks based on various criteria.                                                        |
+| 🔲   | Sort                                       | Enable users to sort tasks by Due date or Assignee members.                                                               |
+| 🚀   | **Collaboration features:**                |
+| 🔲   | Collaboration Tools                        | Allow users to comment on tasks and share files.                                                                          |
+| ✅    | Task Tracking                              | Monitor task progress and status updates.                                                                                 |
+| 🔲   | Notifications                              | Send reminders for deadlines and updates on task status. (Optional: add accent text color or status label on a task card) |
+| 🔲   | Labels and Tags                            | Organize tasks with customizable labels and tags.                                                                         | 👀  |
+| 🎨   | **Visual implementation:**                 |
+| ✅    | Dark Mode                                  | Offer a dark mode option for customizing the user interface.                                                              |
+| ✅    | Mobile Responsiveness                      | Ensure the application is usable on mobile devices.                                                                       |
+| ✅    | Angular animations                         | That improve UX.                                                                                                          |
+| ✅    | Good empty/loading/error states, skeletons | Show user-friendly messages and view without content.                                                                     |
+| 🌐   |                                            |
+| ✅    | Internationalization                       | Two languages using Angular i18n or ngx-translate.                                                                        |
+| 💻   | **User Experience Enhancements:**          |
+| ✅    | Drag-and-Drop Interface                    | Implement a user-friendly drag-and-drop interface for task management.                                                    |
+| 🔲    | Keyboard Shortcuts                         | Provide keyboard shortcuts for common actions to improve efficiency.                                                      |
+| ✅    | Tooltips                                   | Include guided tutorials for new users to help them navigate the application.                                             |
+| 🔲   | Mark task Complete                         | Show success notification or animated image.                                                                              |
+
+---
