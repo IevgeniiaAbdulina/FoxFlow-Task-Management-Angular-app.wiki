@@ -171,9 +171,8 @@ src/
 │   ├── core/
 │   │   ├── services/                      # Application business logic
 │   │   ├── guards/
-│   │   │   ├── auth.guard.ts              # Protects routes based on authentication
-│   │   ├── interceptors/
-│   │   │   ├── auth.interceptor.ts        # Intercepts HTTP requests for authentication
+│   │   │   ├── auth-guard.ts              # Protects routes based on authentication
+|   |   |   |── is-logged-guard.ts
 │   ├── auth/
 │   │   ├── components/
 │   │   │   ├── login/
@@ -181,21 +180,30 @@ src/
 │   │   │   ├── register/
 │   │   │   │   ├── register.ts            # Registration page component
 │   │   ├── services/
-│   │   │   ├── auth.service.ts            # Handles authentication logic
-│   │   ├── auth-store/
-│   │   │   ├── auth-store.ts              # NgRx store for authentication state
-│   │   │   ├── auth-reducer.ts            # NgRx reducer for authentication state
+│   │   │   ├── auth-service.ts            # Handles authentication logic
+│   │   │   ├── users-service.ts           
+│   │   │   ├── firebase-structure-and-services.md  # Firebase documentation        
 │   ├── features/
 │   │   ├── components/
 │   │   │   ├── task-list/
 │   │   │   │   ├── task-list.ts           # Displays list of tasks
 │   │   │   ├── task-detail/
 │   │   │   │   ├── task-detail.ts         # Shows details of a selected task
+│   │   │   ├── home-page/
+│   │   │   │   ├── home-page.ts           # Page for authorized user
+│   │   │   ├── kanban-board/
+│   │   │   │   ├── kanban-board.ts        # Kanban Board view page
+│   │   │   ├── main/
+│   │   │   │   ├── main.ts                # Page for unauthorized user
+│   │   │   ├── project-page/
+│   │   │   │   ├── project-page.ts        # Page with current project data
 │   │   ├── services/
-│   │   │   ├── task.service.ts            # Manages task-related API calls
-│   │   ├── task-store/
-│   │   │   ├── task-store.ts              # NgRx store for task state
-│   │   │   ├── task-reducer.ts            # NgRx reducer for task state
+│   │   │   ├── projects-firebase-service.ts    # Manages project-related API calls
+│   │   │   ├── project-service.ts
+│   │   │   ├── owners-service.ts
+│   │   ├── services/
+│   │   │   ├── firebase-service.ts         # Manages task-related API calls
+│   │   │   ├── language.ts                 # Manages translation
 │   ├── shared/
 │   │   ├── interfaces/
 │   │   ├── directives/
@@ -206,9 +214,14 @@ src/
 │   │   ├── components/
 │   │   │   ├── header.ts                  # Application header component
 │   │   │   ├── footer.ts                  # Application footer component
-│   │   ├── models/
-│   │   │   ├── task.model.ts              # Task data model
-│   │   │   ├── user.model.ts              # User data model
+│   │   │   ├── divider
+│   │   │   ├── sidebar
+│   │   │   ├── project-owner
+│   │   ├── style/
+│   │   │   ├── abstract/
+|   │   │   │   ├── _constant.scss        
+|   │   │   │   ├── _mixins.scss
+|   │   │   │   ├── _placeholders.scss
 │   ├── app.routes.ts                      # Defines application routes
 │   ├── app.ts                             # Root component
 ├── assets/                                # Static assets (images, styles, etc.)
