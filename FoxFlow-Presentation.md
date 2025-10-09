@@ -172,7 +172,7 @@ FoxFlow is built using a modern tech stack that includes:
 | ✅    | Angular animations                         | That improve UX.                                                                                                          |
 | ✅    | Good empty/error states | Show user-friendly messages and view without content.                                                                     |
 | 🌐   |                                            |
-| ✅    | Internationalization                       | Two languages using Angular i18n or ngx-translate.                                                                        |
+| ✅    | Internationalization                       | Two languages using `ngx-translate` (EN, PL).                                                                        |
 | 💻   | **User Experience Enhancements:**          |
 | ✅    | Drag-and-Drop Interface                    | Implement a user-friendly drag-and-drop interface for task management.    
 | ✅    | Tooltips                                   | Provide brief, contextual information about a UI element for better accessibility.                                             |                                                
