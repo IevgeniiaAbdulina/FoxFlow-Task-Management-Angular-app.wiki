@@ -9,6 +9,11 @@
 <summary> Completed tasks </summary>
 
 0. Set up GitHub Projects, task distribution, and documentation.
+  - Разработка проекта проводилась по технике Scrum
+  - Задачи были разбиты на спринты, всего 3 спринта.
+  - Каждый день проводили Дейли митинг, определяли приоритет и эстимейты задач. 
+  - Обсуждали возникшие трудности и проблемы в разработке.
+
 1. FOXFLOW-1-01: Development Environment Configuration.
     * Set up Angular project
     * Configure TypeScript
