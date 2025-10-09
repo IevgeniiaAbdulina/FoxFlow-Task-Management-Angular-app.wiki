@@ -165,7 +165,6 @@ FoxFlow is built using a modern tech stack that includes:
 | 🚀   | **Collaboration features:**                |
 | ✅    | Task Tracking                              | Monitor task progress and status updates.                                                                                 |
 | 🔲   | Collaboration Tools                        | Allow users to comment on tasks and share files.                                                                          |
-| 🔲   | Notifications                              | Send reminders for deadlines and updates on task status. (Optional: add accent text color or status label on a task card) |
 | 🔲   | Labels and Tags                            | Organize tasks with customizable labels and tags.                                                                         |   |
 | 🎨   | **Visual implementation:**                 |
 | ✅    | Dark Mode                                  | Offer a dark mode option for customizing the user interface.                                                              |
