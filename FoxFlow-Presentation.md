@@ -291,6 +291,10 @@ src/
 
 <img width="960" height="510" alt="home-page" src="https://github.com/user-attachments/assets/23a43c5c-3839-4820-814f-3d697500999b" />
 
+<img width="1079" height="523" alt="afternoon" src="https://github.com/user-attachments/assets/cec922a7-74ed-4b75-b9e6-c22b1b9ea136" />
+
+<img width="1080" height="522" alt="afternoon-pl" src="https://github.com/user-attachments/assets/7dfdffaf-bd04-4c2b-9a28-c0c616484fbe" />
+
 </details>
 
 <details>
