@@ -1,6 +1,6 @@
 # Fox Team. FoxFlow - Task Management Angular Application, 2025.
 
-## Ievgenia Abdulina
+## [Ievgeniia Abdulina](https://github.com/ievgeniiaabdulina)
 
 > Role: Team Lead
 
@@ -42,7 +42,7 @@
 
 ---
 
-## Ina Flaryanovich-Kukharava
+## [Ina Flaryanovich-Kukharava](https://github.com/inafk)
 > Role: Developer
 
 <details>
@@ -71,7 +71,7 @@
 
 --- 
 
-## Olga Rekun
+## [Olga Rekun](https://github.com/rekunolya)
 
 > Role: Developer
 
