@@ -101,11 +101,21 @@
 </details>
 
 ---
-## FoxFlow 
-— это интуитивно понятное приложение для управления задачами, разработанное для оптимизации рабочего процесса и повышения производительности.
+## Application Description 
 
-Удобное взаимодействие с участниками команды, установка сроков и отслеживание прогресса в режиме реального времени делает приложение хорошим инструментом для отдельных лиц и команд, стремящихся оптимизировать управление задачами.
+**FoxFlow** is an intuitive task management application designed to streamline your workflow and enhance productivity. 
 
+Easy collaboration with team members, setting deadlines, and tracking progress in real-time make **FoxFlow** a great tool for individuals and teams looking to optimize task management.
+
+<details>
+
+<summary> Description RU </summary>
+
+FoxFlow — это интуитивно понятное приложение для управления задачами, разработанное для оптимизации рабочего процесса и повышения производительности.
+
+Удобное взаимодействие с участниками команды, установка сроков и отслеживание прогресса в режиме реального времени делает приложение отличным инструментом для отдельных лиц и команд, стремящихся оптимизировать управление задачами.
+
+</details>
 ---
 
 ## Built With
