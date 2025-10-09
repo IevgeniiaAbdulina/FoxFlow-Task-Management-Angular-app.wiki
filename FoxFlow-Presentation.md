@@ -188,7 +188,7 @@ FoxFlow is built using a modern tech stack that includes:
 
 <summary> Note: </summary>
 
-- Архитектура приложения основывалась на подходе `Feature Oriented`.
+- Архитектура приложения основывается на подходе `Feature Oriented`.
 
 </details>
 
