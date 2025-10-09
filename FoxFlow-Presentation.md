@@ -170,7 +170,7 @@ FoxFlow is built using a modern tech stack that includes:
 | ✅    | Dark Mode                                  | Offer a dark mode option for customizing the user interface.                                                              |
 | ✅    | Mobile Responsiveness                      | Ensure the application is usable on mobile devices.                                                                       |
 | ✅    | Angular animations                         | That improve UX.                                                                                                          |
-| ✅    | Good empty/loading/error states, skeletons | Show user-friendly messages and view without content.                                                                     |
+| ✅    | Good empty/error states | Show user-friendly messages and view without content.                                                                     |
 | 🌐   |                                            |
 | ✅    | Internationalization                       | Two languages using Angular i18n or ngx-translate.                                                                        |
 | 💻   | **User Experience Enhancements:**          |
