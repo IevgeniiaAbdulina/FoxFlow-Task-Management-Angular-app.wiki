@@ -212,7 +212,7 @@ src/
 │   │   │   ├── projects-firebase-service.ts    # Manages project-related API calls
 │   │   │   ├── project-service.ts
 │   │   │   ├── owners-service.ts
-│   │   ├── services/
+│   ├── services/
 │   │   │   ├── firebase-service.ts         # Manages task-related API calls
 │   │   │   ├── language.ts                 # Manages translation
 │   ├── shared/
