@@ -321,3 +321,12 @@ src/
 <img width="1882" height="auto" alt="image" src="https://github.com/user-attachments/assets/2ae75efe-9615-4114-9b58-504106452815" />
 <img width="1877" height="auto" alt="image" src="https://github.com/user-attachments/assets/04b68f5f-eff1-403c-a896-aa756bbb940a" />
 
+---
+
+<details>
+
+<summary> Notes: </summary>
+
+- rrrr
+
+</details>
