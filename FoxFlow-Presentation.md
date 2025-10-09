@@ -246,7 +246,7 @@ src/
 
 ## Architecture diagram
 
-<img width="1011" height="607" alt="architecture-diagram" src="https://github.com/user-attachments/assets/33b220ae-3497-4d90-ac2a-e8bccaa929d8" />
+<img width="1011" height="auto" alt="architecture-diagram" src="https://github.com/user-attachments/assets/33b220ae-3497-4d90-ac2a-e8bccaa929d8" />
 
 
 ---
@@ -257,7 +257,7 @@ src/
 
 <summary> Main Page </summary>
 
-<img width="960" height="510" alt="main-page" src="https://github.com/user-attachments/assets/cd75e270-c3f3-4f69-95ff-2b9b6f208f6a" />
+<img width="960" height="auto" alt="main-page" src="https://github.com/user-attachments/assets/cd75e270-c3f3-4f69-95ff-2b9b6f208f6a" />
 
 </details>
 
@@ -265,7 +265,7 @@ src/
 
 <summary> Page Not Found (404) </summary>
 
-<img width="960" height="510" alt="page-not-found" src="https://github.com/user-attachments/assets/04577046-267e-4d1e-a812-dc4965e93c4f" />
+<img width="960" height="auto" alt="page-not-found" src="https://github.com/user-attachments/assets/04577046-267e-4d1e-a812-dc4965e93c4f" />
 
 </details>
 
@@ -273,7 +273,7 @@ src/
 
 <summary> Log in Page </summary>
 
-<img width="960" height="510" alt="log-in-page" src="https://github.com/user-attachments/assets/d1eda4ee-c018-4554-9588-0825c0004fcd" />
+<img width="960" height="auto" alt="log-in-page" src="https://github.com/user-attachments/assets/d1eda4ee-c018-4554-9588-0825c0004fcd" />
 
 </details>
 
@@ -281,7 +281,7 @@ src/
 
 <summary> Sign up Page </summary>
 
-<img width="960" height="510" alt="sign-up-page" src="https://github.com/user-attachments/assets/21c28417-432f-409e-a54f-2333edabc541" />
+<img width="960" height="auto" alt="sign-up-page" src="https://github.com/user-attachments/assets/21c28417-432f-409e-a54f-2333edabc541" />
 
 </details>
 
@@ -289,11 +289,11 @@ src/
 
 <summary> Home Page with projects </summary>
 
-<img width="960" height="510" alt="home-page" src="https://github.com/user-attachments/assets/23a43c5c-3839-4820-814f-3d697500999b" />
+<img width="960" height="auto" alt="home-page" src="https://github.com/user-attachments/assets/23a43c5c-3839-4820-814f-3d697500999b" />
 
-<img width="1079" height="523" alt="afternoon" src="https://github.com/user-attachments/assets/cec922a7-74ed-4b75-b9e6-c22b1b9ea136" />
+<img width="1079" height="auto" alt="afternoon" src="https://github.com/user-attachments/assets/cec922a7-74ed-4b75-b9e6-c22b1b9ea136" />
 
-<img width="1080" height="522" alt="afternoon-pl" src="https://github.com/user-attachments/assets/7dfdffaf-bd04-4c2b-9a28-c0c616484fbe" />
+<img width="1080" height="auto" alt="afternoon-pl" src="https://github.com/user-attachments/assets/7dfdffaf-bd04-4c2b-9a28-c0c616484fbe" />
 
 </details>
 
@@ -303,7 +303,7 @@ src/
 
 <img width="1080" height="auto" alt="kanban-page-progress" src="https://github.com/user-attachments/assets/89b9d5b0-4caa-4048-b23b-3330bd6beaaf" />
 
-<img width="1080" height="522" alt="kanban-page-progress-dark" src="https://github.com/user-attachments/assets/ddbd9a06-eacc-4d43-beb0-3bf86174b524" />
+<img width="1080" height="auto" alt="kanban-page-progress-dark" src="https://github.com/user-attachments/assets/ddbd9a06-eacc-4d43-beb0-3bf86174b524" />
 
 </details>
 
@@ -311,13 +311,13 @@ src/
 
 <summary> Task Details </summary>
 
-<img width="960" height="510" alt="task-deteils" src="https://github.com/user-attachments/assets/97a36f91-12bf-44ef-bb63-48b8f6885a50" />
+<img width="960" height="auto" alt="task-deteils" src="https://github.com/user-attachments/assets/97a36f91-12bf-44ef-bb63-48b8f6885a50" />
 
 </details>
 
 ---
 
 ## Test coverage
-<img width="1882" height="915" alt="image" src="https://github.com/user-attachments/assets/2ae75efe-9615-4114-9b58-504106452815" />
-<img width="1877" height="700" alt="image" src="https://github.com/user-attachments/assets/04b68f5f-eff1-403c-a896-aa756bbb940a" />
+<img width="1882" height="auto" alt="image" src="https://github.com/user-attachments/assets/2ae75efe-9615-4114-9b58-504106452815" />
+<img width="1877" height="auto" alt="image" src="https://github.com/user-attachments/assets/04b68f5f-eff1-403c-a896-aa756bbb940a" />
 
