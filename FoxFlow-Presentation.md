@@ -334,6 +334,17 @@ src/
 ---
 
 ## Test coverage
+
+<details>
+
+<summary> Note: </summary>
+
+- Для тестирования приложения использовали Jasmine & Karma.
+  - Были протестированы компоненты и сервисы. 
+  - Для тестирования компонентов использующие сервисы создавались and mock services`.
+
+</details>
+
 <img width="1882" height="auto" alt="image" src="https://github.com/user-attachments/assets/2ae75efe-9615-4114-9b58-504106452815" />
 <img width="1877" height="auto" alt="image" src="https://github.com/user-attachments/assets/04b68f5f-eff1-403c-a896-aa756bbb940a" />
 
@@ -344,9 +355,5 @@ src/
 <summary> Notes: </summary>
 
 - Взаимодействие с сервером происходит с помощью методов Firestore 
-
-- Для тестирования приложения использовали Jasmine & Karma.
-  - Были протестированы компоненты и сервисы. 
-  - Для тестирования компонентов использующие сервисы создавались and mock services`.
 
 </details>
