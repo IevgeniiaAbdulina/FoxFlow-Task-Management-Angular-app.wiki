@@ -141,6 +141,15 @@ FoxFlow is built using a modern tech stack that includes:
 
 ## Roadmap
 
+<details>
+
+<summary> Note: </summary>
+
+- В сжатые сроки мы реализовали основной функционал приложения. 
+- Остальные пункты будут использоваться для дальнейшего масштабирования функционала аппликации.
+
+</details>
+
 | Done | Feature                                    | Description                                                                                                               |
 |------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------| 
 | ✅    | User Authentication                        | Implement OAuth for secure login and user management. Google, GitHub (OAuth)                                              |
@@ -175,6 +184,14 @@ FoxFlow is built using a modern tech stack that includes:
 
 
 ## Project structure
+
+<details>
+
+<summary> Note: </summary>
+
+- Архитектура приложения основывалась на подходе `Feature Oriented`.
+
+</details>
 
 ```
 src/
@@ -326,10 +343,6 @@ src/
 <details>
 
 <summary> Notes: </summary>
-
-- В сжатые сроки мы реализовали основной функционал приложения. Остальные пункты будут использоваться для дальнейшего масштабирования функционала аппликации.
-
-- Архитектура приложения основывалась на подходе `Feature Oriented`.
 
 - Взаимодействие с сервером происходит с помощью методов Firestore 
 
