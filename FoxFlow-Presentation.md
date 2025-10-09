@@ -301,7 +301,9 @@ src/
 
 <summary> Kanban Board Page </summary>
 
-<img width="960" height="510" alt="kanban-page" src="https://github.com/user-attachments/assets/7d32e46c-b21f-4d67-9792-c528920f7107" />
+<img width="1080" height="auto" alt="kanban-page-progress" src="https://github.com/user-attachments/assets/89b9d5b0-4caa-4048-b23b-3330bd6beaaf" />
+
+<img width="1080" height="522" alt="kanban-page-progress-dark" src="https://github.com/user-attachments/assets/ddbd9a06-eacc-4d43-beb0-3bf86174b524" />
 
 </details>
 
