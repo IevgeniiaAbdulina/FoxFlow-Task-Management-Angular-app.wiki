@@ -315,9 +315,3 @@ src/
 <img width="1882" height="915" alt="image" src="https://github.com/user-attachments/assets/2ae75efe-9615-4114-9b58-504106452815" />
 <img width="1877" height="700" alt="image" src="https://github.com/user-attachments/assets/04b68f5f-eff1-403c-a896-aa756bbb940a" />
 
-
----
-
-## Lighthouse numbers
-
-<img width="781" height="177" alt="Lighthouse-report" src="https://github.com/user-attachments/assets/1738f13b-fb19-455e-81c4-d7f7e9494582" />
