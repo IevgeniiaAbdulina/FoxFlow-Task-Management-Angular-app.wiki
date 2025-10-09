@@ -23,7 +23,7 @@
     * Login & Registration page
     * Complex form with custom validators
     * Implement error handling
-    * Handle user authentication (Firebase authentication state observer and get user data)
+    * Handle user authentication (Firebase authentication state observer)
 5. FOXFLOW-2-02: Redirection.
     * AuthGuard & IsLoggedGuard.
     * Notification Service.
@@ -82,12 +82,12 @@
 
 1. FOXFLOW-1-04: Firebase project
     * Configure Firebase [Firebase Console].
-    * Add Firebase to the project.
+    * Add Firebase to the application.
 2. FOXFLOW-2-04: Main Page content
     * Application Title, Description, Main Goals.
     * Team Members, role in project, GitHub links.
 3. FOXFLOW-3-02: Task Service
-    * HTTP requests, Firebase connection
+    * HTTP requests, Firebase connection (Realtime Firebase Database)
     * Methods to create, edit, and delete tasks.
 4. FOXFLOW-3-07: Kanban board
     * Tasks column (todo, in-progress, done)
